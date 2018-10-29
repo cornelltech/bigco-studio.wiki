@@ -1,0 +1,135 @@
+**BigCo Studio (TECH 5920)**
+
+**Spring 2019**
+
+**Instructors**: Chad Dickerson ([chad.dickerson@cornell.edu](mailto:chad.dickerson@cornell.edu)) and Bradley Horowitz ([bjh234@cornell.edu](mailto:bjh234@cornell.edu)) 
+
+**Catalog description**: In this class, students will learn how to successfully navigate the opportunities and challenges of a BigCo (Big Company) and build products in a complex environment at scale. Students will also learn about how business development, M&A, and other corporate activities complement, and sometimes compete with product teams to drive larger strategic initiatives forward in BigCos. Students will work in teams matched with a real-world opportunity and advisor from a BigCo. Teams will then build and pitch a working product in three sprints culminating in a final presentation and demo. The class will include lectures and prominent guest speakers from the industry.
+
+**Prerequisites**: Product Studio (TECH 5900), Startup and Product Ideas (TECH 5100), Becoming a Leader in the Digital World (TECH 5000)
+
+**Textbook(s) and/or Other Required Materials: **Readings listed in week-by-week schedule
+
+**Week-by-week schedule and readings**
+
+**Class Times:**
+
+Section 1: 3:20p- 4:35p        
+
+Section 2: 4:45p- 6:00p
+
+[[TOC]]
+
+# **Innovator’s Dilemma (January 24)**
+
+Framing the challenge & opportunity in BigCos. What advantages do BigCos have when it comes to building successful products? What disadvantages?
+
+Readings:
+
+* "[Why Good Companies Fail to Thrive in Fast-Moving Industries](https://hbsp.harvard.edu/product/1713BC-PDF-ENG)" (Clayton Christensen)
+
+# **Culture and organization (January 31****)**
+
+Understanding culture and how organizations work is one of the keys to getting work done. In this class, we will cover: 
+
+* Vision/Mission/Strategy/Objectives: how companies articulate them (or don’t) and how that affects product development
+
+* Structure of big companies (PA’s, Focus Areas, Business Units)
+
+* Operating capital v. balance sheet capital
+
+* Pendulum of centralized vs. decentralized
+
+* Roles of Corp Dev, Biz Dev, Research, Product Teams in innovation
+
+* Decision-making culture - how are decisions made?
+
+Readings:
+
+* Steven Sinofsky (ex MSFT exec): [Functional vs. Unit Organizations](https://medium.learningbyshipping.com/functional-versus-unit-organizations-6b82bfbaa57)
+
+* Andy Grove (Chapters 7 and 8 in *High Output Management *about centralization vs. decentralization)
+
+* "[From vision to values: the importance of defining your core](https://www.linkedin.com/pulse/20121029044359-22330283-to-manage-hyper-growth-get-your-launch-trajectory-right/)," Jeff Weiner at LinkedIn
+
+* [At Netflix, Radical Transparency and Blunt Firings Unsettle the Ranks: Buzzwords and anxiety fill the hallways as Hollywood giant tries to maintain a winning culture amid breakneck growth](https://www.wsj.com/articles/at-netflix-radical-transparency-and-blunt-firings-unsettle-the-ranks-1540497174 ) (WSJ, October 26, 2018)
+
+*BigCo advisors pitch after this class*
+
+*Team matches are done on 2/4*
+
+# **Developing and selling your pitch (February 7)**
+
+What/how to build. Now that you’ve been matched to a BigCo, it’s time to learn about your specific sponsor company. Who are you pitching to? What are you asking for? What does success look like? How do you get resources and attention for your project if/when no one seems to care?
+
+Possible readings:
+
+* "[What is Amazon’s approach to product development and product management?](https://www.quora.com/What-is-Amazons-approach-to-product-development-and-product-management)" (Quora answer from former PM at Amazon and current PM at Airbnb which outlines “work backwards,” ie. write press release first approach)
+
+* [How does Amazon stay at Day One?](https://www.forbes.com/sites/innovatorsdna/2017/08/08/how-does-amazon-stay-at-day-one/)
+
+# **Sprint 1 (February 15)**
+
+Deliverable: Initial idea / "product narrative" presentations
+
+[Sample deck ](http://buildboard-10044.cornelltech.io/team/CTSS18-40.html)of a good team in Startup Studio spring 18. Other decks [here](http://buildboard-10044.cornelltech.io/) (click inside a team profile).
+
+# **Building for millions and billions (February 21)**
+
+In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability / accessibility, and others. 
+
+# **Incubators, accelerators, and Brickhouses (February 28)**
+
+Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB). What role do these play in delivering products that matter?
+
+# **Cultural change (March 7)**
+
+What to do when things aren’t working. How to effectively challenge/change culture. Is your BigCo up to the innovation task? How do you know when it is time to pursue another project, work somewhere else, or just plain quit?
+
+Possible readings
+
+* Peter Drucker, "Don’t Change Corporate Culture, Use it!" (WSJ, March 28, 1991)
+
+* "[A Wise Man Leaves Facebook,](https://www.nytimes.com/2018/09/27/opinion/facebook-instagram-systrom.html)" Kara Swisher (about Kevin Systrom of Instagram leaving Facebook)
+
+# **Sprint 2 (March 15)**
+
+# **The role of M&A and corporate VC (March 21)**
+
+Should you consider buying instead of building? In this lecture, we’ll explore:
+
+* M&A 101:  The mechanics of how acquisitions work
+
+* M&A 102: Buy vs. building capabilities yourself
+
+* Partnership 101/ Biz Dev & Corp Dev
+
+* Corporate venture investing
+
+Possible readings: 
+
+* [M&A: Expectations in Venture Integration](https://medium.learningbyshipping.com/vi-803491cd8c86) (Steven Sinofsky, former MSFT senior exec)
+
+* [Entrepreneurs: It’s time to put corporate VCs back on your short list](https://techcrunch.com/2018/09/19/entrepreneurs-its-time-to-put-corporate-vcs-back-on-your-short-list-were-not-all-the-same/) (Gil Beyda, Comcast Ventures)
+
+* [Corporate venture investment climbs higher throughout 2018](https://techcrunch.com/2018/09/22/corporate-venture-investment-climbs-higher-throughout-2018/ )
+
+# **Hazards ahead!  (March 28)**
+
+BigCo life is full of activity that can be a distraction to building products. Some of these include re-orgs, budgeting, M&A that threatens to replace your product line and possibly team, competitive pressures, and even investor pressure. We will talk through these and how to think about them while staying focused on your work.
+
+# **"Spinning in" (April 11)**
+
+How do you "spin in" your new product in a BigCo and make it durable and long-lasting?
+
+# **Going rogue (April 18)**
+
+Best Practices for "going off the reservation" to get things done. Risks/rewards. “I thought I could get fired for what I was doing. . . but then I won the company’s most prestigious award” (actual thing that has happened to your instructors!). And what happens when you “win” and you have to switch from being a “pirate” to a “captain.”
+
+Possible readings
+
+* [CIA Simple Sabotage Field Manual](https://www.cia.gov/news-information/featured-story-archive/2012-featured-story-archive/simple-sabotage.html) (1944)
+
+# **Sprint 3 (April 26)**
+
+# **Final presentations (May 2)**
