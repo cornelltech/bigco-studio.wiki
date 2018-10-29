@@ -1,4 +1,4 @@
-** Note: This is a draft! **
+**Note: This is a draft!**
 
 **BigCo Studio (TECH 5920)**
 
