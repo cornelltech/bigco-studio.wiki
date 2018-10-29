@@ -137,3 +137,5 @@ Possible readings
 Deliverable: complete narrative with working demo
 
 # **Final presentations (May 2)**
+
+Present your final product!
