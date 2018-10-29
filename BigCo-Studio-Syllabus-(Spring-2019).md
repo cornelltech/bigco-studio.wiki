@@ -74,8 +74,6 @@ Possible readings:
 
 Deliverable: Initial idea / "product narrative" presentations
 
-[Sample deck ](http://buildboard-10044.cornelltech.io/team/CTSS18-40.html)of a good team in Startup Studio spring 18. Other decks [here](http://buildboard-10044.cornelltech.io/) (click inside a team profile).
-
 # **Building for millions and billions (February 21)**
 
 In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability / accessibility, and others. 
@@ -95,6 +93,8 @@ Possible readings
 * "[A Wise Man Leaves Facebook,](https://www.nytimes.com/2018/09/27/opinion/facebook-instagram-systrom.html)" Kara Swisher (about Kevin Systrom of Instagram leaving Facebook)
 
 # **Sprint 2 (March 15)**
+
+Deliverable: validation of your idea with your advisor and customers.
 
 # **The role of M&A and corporate VC (March 21)**
 
@@ -133,5 +133,7 @@ Possible readings
 * [CIA Simple Sabotage Field Manual](https://www.cia.gov/news-information/featured-story-archive/2012-featured-story-archive/simple-sabotage.html) (1944)
 
 # **Sprint 3 (April 26)**
+
+Deliverable: complete narrative with working demo
 
 # **Final presentations (May 2)**
