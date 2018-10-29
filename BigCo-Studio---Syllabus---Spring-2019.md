@@ -8,7 +8,9 @@
 
 **Prerequisites**: Product Studio (TECH 5900), Startup and Product Ideas (TECH 5100), Becoming a Leader in the Digital World (TECH 5000)
 
-**Textbook(s) and/or Other Required Materials: **Readings listed in week-by-week schedule
+**Textbook(s) and/or Other Required Materials:** 
+
+Readings listed in week-by-week schedule
 
 **Week-by-week schedule and readings**
 
@@ -18,8 +20,6 @@ Section 1: 3:20p- 4:35p
 
 Section 2: 4:45p- 6:00p
 
-[[TOC]]
-
 # **Innovator’s Dilemma (January 24)**
 
 Framing the challenge & opportunity in BigCos. What advantages do BigCos have when it comes to building successful products? What disadvantages?
@@ -28,7 +28,7 @@ Readings:
 
 * "[Why Good Companies Fail to Thrive in Fast-Moving Industries](https://hbsp.harvard.edu/product/1713BC-PDF-ENG)" (Clayton Christensen)
 
-# **Culture and organization (January 31****)**
+# **Culture and organization (January 31)**
 
 Understanding culture and how organizations work is one of the keys to getting work done. In this class, we will cover: 
 
@@ -48,7 +48,7 @@ Readings:
 
 * Steven Sinofsky (ex MSFT exec): [Functional vs. Unit Organizations](https://medium.learningbyshipping.com/functional-versus-unit-organizations-6b82bfbaa57)
 
-* Andy Grove (Chapters 7 and 8 in *High Output Management *about centralization vs. decentralization)
+* Andy Grove (Chapters 7 and 8 in *High Output Management* about centralization vs. decentralization)
 
 * "[From vision to values: the importance of defining your core](https://www.linkedin.com/pulse/20121029044359-22330283-to-manage-hyper-growth-get-your-launch-trajectory-right/)," Jeff Weiner at LinkedIn
 
