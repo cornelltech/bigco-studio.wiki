@@ -80,7 +80,7 @@ In a startup, you hack something together and you ship it then see what happens.
 
 # **Incubators, accelerators, and Brickhouses (February 28)**
 
-Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB). In some companies, special divisions/teams are set up to focus on specific projects, often in a special office away from corporate HQ. What role do these types of efforts play in delivering products that matter?
+Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB). In some companies, special divisions/teams are set up to focus on specific projects, often in a special office away from corporate HQ. What role do these types of efforts play in delivering products that matter? What works and doesn't work?
 
 # **Cultural change (March 7)**
 
