@@ -94,23 +94,23 @@ Possible readings
 
 # **Sprint 2 (March 15)**
 
-Deliverable: validation of your idea with your advisor and customers.
+Deliverable: validation of your idea with your BigCo advisor and customers.
 
 # **The role of M&A and corporate VC (March 21)**
 
 Should you consider buying instead of building? In this lecture, we’ll explore:
 
-* M&A 101:  The mechanics of how acquisitions work
+* M&A 101: The mechanics of how acquisitions work
 
 * M&A 102: Buy vs. building capabilities yourself
 
-* Partnership 101/ Biz Dev & Corp Dev
+* Partnership 101 /Biz Dev & Corp Dev
 
 * Corporate venture investing
 
 Possible readings: 
 
-* [M&A: Expectations in Venture Integration](https://medium.learningbyshipping.com/vi-803491cd8c86) (Steven Sinofsky, former MSFT senior exec)
+* [M&A: Expectations in Venture Integration](https://medium.learningbyshipping.com/vi-803491cd8c86) (Steven Sinofsky)
 
 * [Entrepreneurs: It’s time to put corporate VCs back on your short list](https://techcrunch.com/2018/09/19/entrepreneurs-its-time-to-put-corporate-vcs-back-on-your-short-list-were-not-all-the-same/) (Gil Beyda, Comcast Ventures)
 
