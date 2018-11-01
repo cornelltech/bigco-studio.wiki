@@ -1,4 +1,4 @@
-**Note: This is a draft. If you have feedback (especially if you are a leader at a BigCo), please email us! We are very open to feedback and would love to hear from you.**
+**Note: This is a draft. If you have feedback (especially if you are a leader at a BigCo), please email us! We are very open to feedback and would love to hear from you. Read more about [BigCo Studio on the Cornell Tech web site](https://tech.cornell.edu/bigco/) or in [this blog post](https://blog.chaddickerson.com/2018/10/18/bigco-studio/) from one of the instructors.**
 
 **BigCo Studio (TECH 5920)**
 
