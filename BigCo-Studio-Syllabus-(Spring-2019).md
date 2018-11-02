@@ -70,7 +70,7 @@ Possible readings:
 
 * [How does Amazon stay at Day One?](https://www.forbes.com/sites/innovatorsdna/2017/08/08/how-does-amazon-stay-at-day-one/)
 
-# **Sprint 1 (February 15)**
+# **Sprint 1 (February 14 & 15)**
 
 Deliverable: Initial idea / "product narrative" presentations
 
@@ -92,7 +92,7 @@ Possible readings
 
 * "[A Wise Man Leaves Facebook,](https://www.nytimes.com/2018/09/27/opinion/facebook-instagram-systrom.html)" Kara Swisher (about Kevin Systrom of Instagram leaving Facebook)
 
-# **Sprint 2 (March 15)**
+# **Sprint 2 (March 14 & 15)**
 
 Deliverable: validation of your idea with your BigCo advisor and customers.
 
@@ -132,7 +132,7 @@ Possible readings
 
 * [CIA Simple Sabotage Field Manual](https://www.cia.gov/news-information/featured-story-archive/2012-featured-story-archive/simple-sabotage.html) (1944)
 
-# **Sprint 3 (April 26)**
+# **Sprint 3 (April 25 & 26)**
 
 Deliverable: complete narrative with working demo
 
