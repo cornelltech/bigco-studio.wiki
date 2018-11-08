@@ -80,7 +80,10 @@ Possible readings:
 **Requirements**: 4 mins 
 
 Team/ Intro \
-Product narrative, Why/why now, Personas, and Vision \
+Product narrative \
+Why/why now \
+Personas \
+Vision \
 Demo (lo-fi or hi-fi) \
 Next stepsi or hi-fi)
 Next steps
@@ -114,16 +117,11 @@ Possible readings
 
 **Requirements**: 4 mins 
 
-Strong Intro
-
-Strong narrative and Vision
-
-Show a Demo (no lo-fi)
-
-Show validation
-
-Show your strategy 
-
+Strong Intro \
+Strong narrative and Vision \
+Show a Demo (no lo-fi) \
+Show validation  \
+Show your strategy \
 Next steps
 
 # **The role of M&A and corporate VC (March 21)**
@@ -172,16 +170,11 @@ Possible readings
 
 **Requirements**: 4 mins 
 
-Strong Intro
-
-Strong narrative and vision
-
-Show a Demo (no lo-fi)
-
-Show validation
-
-Show your strategy/tech 
-
+Strong Intro  \
+Strong narrative and vision \
+Show a Demo (no lo-fi) \
+Show validation \
+Show your strategy/tech  \
 Next steps
 
 # **Final presentations (May 2)**
