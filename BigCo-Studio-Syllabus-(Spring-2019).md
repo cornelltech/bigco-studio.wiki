@@ -71,8 +71,21 @@ Possible readings:
 * [How does Amazon stay at Day One?](https://www.forbes.com/sites/innovatorsdna/2017/08/08/how-does-amazon-stay-at-day-one/)
 
 # **Sprint 1 (February 14 & 15)**
+* 3:30pm kickoff (2/13)
+* 3pm presentations, party 5:00-6:30pm (2/14)
+* Update the Buildboard with product narrative (140 characters max), add a team and individual members photo, and raise your flag on your whiteboard
+* Every team member must be prepared to give your Sprint presentation in front of the class 
+* Upload Sprint 1 Presentation and add to Buildboard
 
-Deliverable: Initial idea / "product narrative" presentations
+**Requirements: **4 mins 
+Team/ Intro
+Product narrative
+Why/why now
+Personas
+Vision
+Demo (lo-fi or hi-fi)
+Next steps
+
 
 # **Building for millions and billions (February 21)**
 
@@ -94,7 +107,19 @@ Possible readings
 
 # **Sprint 2 (March 14 & 15)**
 
-Deliverable: validation of your idea with your BigCo advisor and customers.
+* 4pm kickoff (3/22)
+* 5-6:30pm presentations, party 6:30-7:30pm (3/23)
+* Update the Buildboard with product narrative (140 characters max)
+* Every team member must be prepared to give your Sprint presentation in front of the class
+* Post Sprint 2 Presentation to Buildboard and sheet
+
+**Requirements:** 4 mins 
+Strong Intro
+Strong narrative and Vision
+Show a Demo (no lo-fi)
+Show validation
+Show your strategy 
+Next steps
 
 # **The role of M&A and corporate VC (March 21)**
 
@@ -134,7 +159,19 @@ Possible readings
 
 # **Sprint 3 (April 25 & 26)**
 
-Deliverable: complete narrative with working demo
+* 3:30pm kickoff (4/25)
+* 3pm presentations, happy hour 5:00-6:30pm (4/26)
+* Every team member must be prepared to give your Sprint presentation in front of the class
+* Finalize Buildboard update with product narrative (140 characters max)
+* Post Sprint 3 presentation to Buildboard
+
+**Requirements:** 4 mins 
+Strong Intro
+Strong narrative and vision
+Show a Demo (no lo-fi)
+Show validation
+Show your strategy/tech 
+Next steps
 
 # **Final presentations (May 2)**
 
