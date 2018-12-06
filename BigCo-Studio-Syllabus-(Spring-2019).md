@@ -18,11 +18,10 @@ Readings listed in week-by-week schedule
 
 **Class Times:**
 
-Section 1: 3:20p- 4:35p        
-
-Section 2: 4:45p- 6:00p
+Thursdays 4:45p- 6:00p
 
 # **Innovator’s Dilemma (January 24)**
+_Bradley Horowitz on campus_
 
 Framing the challenge & opportunity in BigCos. What advantages do BigCos have when it comes to building successful products? What disadvantages?
 
@@ -31,6 +30,7 @@ Readings:
 * "[Why Good Companies Fail to Thrive in Fast-Moving Industries](https://hbsp.harvard.edu/product/1713BC-PDF-ENG)" (Clayton Christensen)
 
 # **Culture and organization (January 31)**
+_Bradley Horowitz on campus_
 
 Understanding culture and how organizations work is one of the keys to getting work done. In this class, we will cover: 
 
@@ -71,6 +71,8 @@ Possible readings:
 * [How does Amazon stay at Day One?](https://www.forbes.com/sites/innovatorsdna/2017/08/08/how-does-amazon-stay-at-day-one/)
 
 # **Sprint 1 (February 14 & 15)**
+_Bradley Horowitz on campus_
+
 *   3:30pm kickoff (2/13)
 *   3pm presentations, party 5:00-6:30pm (2/14)
 *   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo, and raise your flag on your whiteboard
@@ -94,6 +96,7 @@ Next steps
 In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability / accessibility, and others. 
 
 # **Incubators, accelerators, and Brickhouses (February 28)**
+_Bradley Horowitz on campus_
 
 Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB). In some companies, special divisions/teams are set up to focus on specific projects, often in a special office away from corporate HQ. What role do these types of efforts play in delivering products that matter? What works and doesn't work?
 
@@ -108,6 +111,7 @@ Possible readings
 * "[A Wise Man Leaves Facebook,](https://www.nytimes.com/2018/09/27/opinion/facebook-instagram-systrom.html)" Kara Swisher (about Kevin Systrom of Instagram leaving Facebook)
 
 # **Sprint 2 (March 14 & 15)**
+_Bradley Horowitz on campus_
 
 *   4pm kickoff (3/22)
 *   5-6:30pm presentations, party 6:30-7:30pm (3/23)
@@ -149,6 +153,7 @@ Possible readings:
 BigCo life is full of activity that can be a distraction to building products. Some of these include re-orgs, budgeting, M&A that threatens to replace your product line and possibly team, competitive pressures, and even investor pressure. We will talk through these and how to think about them while staying focused on your work.
 
 # **"Spinning in" (April 11)**
+_Bradley Horowitz on campus_
 
 How do you "spin in" your new product in a BigCo and make it durable and long-lasting?
 
@@ -161,6 +166,7 @@ Possible readings
 * [CIA Simple Sabotage Field Manual](https://www.cia.gov/news-information/featured-story-archive/2012-featured-story-archive/simple-sabotage.html) (1944)
 
 # **Sprint 3 (April 25 & 26)**
+_Bradley Horowitz on campus_
 
 *   3:30pm kickoff (4/25)
 *   3pm presentations, happy hour 5:00-6:30pm (4/26)
@@ -178,5 +184,6 @@ Show your strategy/tech  \
 Next steps
 
 # **Final presentations (May 2)**
+_Bradley Horowitz on campus_
 
 Present your final product! You will present to your peers on this date and will be required to set up an appointment to present to your BigCo advisor as well.
