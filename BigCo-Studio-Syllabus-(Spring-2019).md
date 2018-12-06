@@ -90,7 +90,6 @@ Demo (lo-fi or hi-fi) \
 Next stepsi or hi-fi)
 Next steps
 
-
 # **Building for millions and billions (February 21)**
 
 In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability / accessibility, and others. 
@@ -109,6 +108,8 @@ Possible readings
 * Peter Drucker, "Don’t Change Corporate Culture, Use it!" (WSJ, March 28, 1991)
 
 * "[A Wise Man Leaves Facebook,](https://www.nytimes.com/2018/09/27/opinion/facebook-instagram-systrom.html)" Kara Swisher (about Kevin Systrom of Instagram leaving Facebook)
+
+* [CIA Simple Sabotage Field Manual](https://www.cia.gov/news-information/featured-story-archive/2012-featured-story-archive/simple-sabotage.html) (1944)
 
 # **Sprint 2 (March 14 & 15)**
 _Bradley Horowitz on campus_
@@ -159,10 +160,6 @@ How do you "spin in" your new product in a BigCo and make it durable and long-la
 
 # **The Art of Communication (April 18)**
 A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to communicate requirements, track work, articulate goals, show progress, communicate within team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of students' specific experiences in their projects that may be relevant to the topic.
-
-Possible readings
-
-* [CIA Simple Sabotage Field Manual](https://www.cia.gov/news-information/featured-story-archive/2012-featured-story-archive/simple-sabotage.html) (1944)
 
 # **Sprint 3 (April 25 & 26)**
 _Bradley Horowitz on campus_
