@@ -158,7 +158,7 @@ _Bradley Horowitz on campus_
 How do you "spin in" your new product in a BigCo and make it durable and long-lasting? What happens when a disruptive product you've built internally needs to scale and you have to switch from being a "pirate" to a "captain"?
 
 # **The Art of Communication (April 18)**
-A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to track work, articulate goals, show progress, communicate within team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of students' specific experiences in their projects that may be relevant to the topic.
+A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to communicate requirements, track work, articulate goals, show progress, communicate within team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of students' specific experiences in their projects that may be relevant to the topic.
 
 Possible readings
 
