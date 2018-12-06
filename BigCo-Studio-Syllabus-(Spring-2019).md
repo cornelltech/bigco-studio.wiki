@@ -155,11 +155,10 @@ BigCo life is full of activity that can be a distraction to building products. S
 # **"Spinning in" (April 11)**
 _Bradley Horowitz on campus_
 
-How do you "spin in" your new product in a BigCo and make it durable and long-lasting?
+How do you "spin in" your new product in a BigCo and make it durable and long-lasting? What happens when a disruptive product you've built internally needs to scale and you have to switch from being a "pirate" to a "captain"?
 
-# **Going rogue (April 18)**
-
-Best Practices for "going off the reservation" to get things done. Risks/rewards. “I thought I could get fired for what I was doing. . . but then I won the company’s most prestigious award” (actual thing that has happened to your instructors!). And what happens when you “win” and you have to switch from being a “pirate” to a “captain.”
+# **The Art of Communication (April 18)**
+A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to track work, articulate goals, show progress, communicate within team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of students' specific experiences in their projects that may be relevant to the topic.
 
 Possible readings
 
