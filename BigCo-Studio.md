@@ -10,7 +10,7 @@ Welcome to the BigCo Studio wiki!
 
 **Class operations**
 
-Grading
+[Grading](https://github.com/cornelltech/bigco-studio/wiki/Grading)
 
 If you have questions and/or feedback, feel free to email us:
 
