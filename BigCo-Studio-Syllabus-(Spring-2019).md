@@ -75,7 +75,7 @@ _Bradley Horowitz on campus_
 
 *   3:30pm kickoff (2/13)
 *   3pm presentations, party 5:00-6:30pm (2/14)
-*   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo, and raise your flag on your whiteboard
+*   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class 
 *   Upload Sprint 1 Presentation and add to Buildboard
 
@@ -87,7 +87,6 @@ Why/why now \
 Personas \
 Vision \
 Demo (lo-fi or hi-fi) \
-Next stepsi or hi-fi)
 Next steps
 
 # **Building for millions and billions (February 21)**
