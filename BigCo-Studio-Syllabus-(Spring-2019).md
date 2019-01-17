@@ -35,7 +35,6 @@ Framing the challenge & opportunity in BigCos. What advantages do BigCos have wh
 **HOMEWORK:**
 - Read all BigCo Company 1-pagers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching. NOTE: During the company pitching, write down some key takeaways for each company as you will be required to submit a paper on your rankings.
 
-
 # **Culture and organization (January 31)**
 _Bradley Horowitz on campus_
 
@@ -72,7 +71,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 - After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your team's makeup could help you navigate within your matched companies org structure to be successful. **DUE by Friday, 2/7 by 3:00p.**
 
- **Developing and selling your pitch (February 7)**
+# **Developing and selling your pitch (February 7)**
 
 What/how to build. Now that you’ve been matched to a BigCo, it’s time to learn about your specific sponsor company. Who are you pitching to? What are you asking for? What does success look like? How do you get resources and attention for your project if/when no one seems to care? How do you do product discovery inside a BigCo where incentives across teams may not be aligned?
 
