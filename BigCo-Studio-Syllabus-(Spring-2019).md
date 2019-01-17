@@ -32,8 +32,8 @@ Framing the challenge & opportunity in BigCos. What advantages do BigCos have wh
 
 * "[Why Good Companies Fail to Thrive in Fast-Moving Industries](https://github.com/cornelltech/bigco-studio/blob/master/innovators%20dilemma.pdf)" (Clayton Christensen)
 
-***HOMEWORK:**
-Read all BigCo Company 1-pagers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching. NOTE: During the company pitching, write down some key takeaways for each company as you will be required to submit a paper on your ranking.
+**HOMEWORK:**
+- Read all BigCo Company 1-pagers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching. NOTE: During the company pitching, write down some key takeaways for each company as you will be required to submit a paper on your rankings.
 
 
 # **Culture and organization (January 31)**
@@ -66,12 +66,15 @@ Understanding culture and how organizations work is one of the keys to getting w
 * [At Netflix, Radical Transparency and Blunt Firings Unsettle the Ranks: Buzzwords and anxiety fill the hallways as Hollywood giant tries to maintain a winning culture amid breakneck growth](https://www.wsj.com/articles/at-netflix-radical-transparency-and-blunt-firings-unsettle-the-ranks-1540497174 ) (WSJ, October 26, 2018)
 
 **HOMEWORK:**
-Rank all companies for team matching and submit a team reflrectio one-pager detailing why your team has chosen to rank the companies this way. This paper should give insights on the team's interests are and what you want to achieve as a team. A link to submit the rankings and paper will be emailed to you. DUE by Friday, 2/1 at 6:00p. 
-
+- Rank all companies for team matching and submit a team reflection one-pager detailing why your team has chosen to rank the companies this way. This paper should give insights on the team's interests and what you want to achieve as a team. A link to submit the rankings and paper will be emailed to you. **DUE by Friday, 2/1 by 6:00p.**
 
 *Team matches are done by 2/5 noon*
 
-# **Developing and selling your pitch (February 7)**
+- After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your team's makeup could help you navigate within your matched companies org structure to be successful.
+
+**DUE by Friday, 2/7 by 3:00p.**
+
+ **Developing and selling your pitch (February 7)**
 
 What/how to build. Now that you’ve been matched to a BigCo, it’s time to learn about your specific sponsor company. Who are you pitching to? What are you asking for? What does success look like? How do you get resources and attention for your project if/when no one seems to care? How do you do product discovery inside a BigCo where incentives across teams may not be aligned?
 
