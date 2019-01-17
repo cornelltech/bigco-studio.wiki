@@ -18,16 +18,23 @@ Readings listed in week-by-week schedule
 
 **Class Times:**
 
-Thursdays 4:45p- 6:00p
+Thursdays 
+Teamtime: 3:20p- 4:35p
+Lectures: 4:45p- 6:00p
+Crit: 6:15p- 7:25p
 
 # **Innovator’s Dilemma (January 24)**
 _Bradley Horowitz on campus_
 
 Framing the challenge & opportunity in BigCos. What advantages do BigCos have when it comes to building successful products? What disadvantages?
 
-Readings:
+**Readings:**
 
 * "[Why Good Companies Fail to Thrive in Fast-Moving Industries](https://github.com/cornelltech/bigco-studio/blob/master/innovators%20dilemma.pdf)" (Clayton Christensen)
+
+***HOMEWORK:**
+Read all BigCo Company 1-papers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching.
+
 
 # **Culture and organization (January 31)**
 _Bradley Horowitz on campus_
@@ -46,7 +53,9 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 * Decision-making culture - how are decisions made?
 
-Readings:
+*BigCo Company pitches 6:00p Tata 141 followed by reception and networking*
+
+**Readings:**
 
 * Steven Sinofsky: [Functional vs. Unit Organizations](https://medium.learningbyshipping.com/functional-versus-unit-organizations-6b82bfbaa57)
 
@@ -56,9 +65,14 @@ Readings:
 
 * [At Netflix, Radical Transparency and Blunt Firings Unsettle the Ranks: Buzzwords and anxiety fill the hallways as Hollywood giant tries to maintain a winning culture amid breakneck growth](https://www.wsj.com/articles/at-netflix-radical-transparency-and-blunt-firings-unsettle-the-ranks-1540497174 ) (WSJ, October 26, 2018)
 
-*BigCo advisors pitch after this class*
+**HOMEWORK:**
+Rank all companies for team matching and submit a one-pager detailing why your team has chosen to rank the companies this way. This paper should give insights on the team's interests and what you want to achieve as a team.DUE by Friday, 2/1 at 6:00p. 
 
-*Team matches are done on 2/4*
+A link to submit the rankings and paper will be emailed to you.
+
+Matched reflection paper
+
+*Team matches are done by 2/5 noon*
 
 # **Developing and selling your pitch (February 7)**
 
