@@ -6,7 +6,7 @@ Welcome to the BigCo Studio wiki!
 
 **Syllabus**
 
-[Draft syllabus for Spring 2019](https://github.com/cornelltech/bigco-studio/wiki/BigCo-Studio-Syllabus-(Spring-2019))
+[Syllabus for Spring 2019](https://github.com/cornelltech/bigco-studio/wiki/BigCo-Studio-Syllabus-(Spring-2019))
 
 **Class operations**
 
