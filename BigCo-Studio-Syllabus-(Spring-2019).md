@@ -33,7 +33,7 @@ Framing the challenge & opportunity in BigCos. What advantages do BigCos have wh
 * "[Why Good Companies Fail to Thrive in Fast-Moving Industries](https://github.com/cornelltech/bigco-studio/blob/master/innovators%20dilemma.pdf)" (Clayton Christensen)
 
 ***HOMEWORK:**
-Read all BigCo Company 1-papers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching.
+Read all BigCo Company 1-pagers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching. NOTE: During the company pitching, write down some key takeaways for each company as you will be required to submit a paper on your ranking.
 
 
 # **Culture and organization (January 31)**
@@ -53,7 +53,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 * Decision-making culture - how are decisions made?
 
-*BigCo Company pitches 6:00p Tata 141 followed by reception and networking*
+***BigCo Company pitches at 6:00p in Tata 141 followed by reception and networking***
 
 **Readings:**
 
@@ -66,11 +66,8 @@ Understanding culture and how organizations work is one of the keys to getting w
 * [At Netflix, Radical Transparency and Blunt Firings Unsettle the Ranks: Buzzwords and anxiety fill the hallways as Hollywood giant tries to maintain a winning culture amid breakneck growth](https://www.wsj.com/articles/at-netflix-radical-transparency-and-blunt-firings-unsettle-the-ranks-1540497174 ) (WSJ, October 26, 2018)
 
 **HOMEWORK:**
-Rank all companies for team matching and submit a one-pager detailing why your team has chosen to rank the companies this way. This paper should give insights on the team's interests and what you want to achieve as a team.DUE by Friday, 2/1 at 6:00p. 
+Rank all companies for team matching and submit a team reflrectio one-pager detailing why your team has chosen to rank the companies this way. This paper should give insights on the team's interests are and what you want to achieve as a team. A link to submit the rankings and paper will be emailed to you. DUE by Friday, 2/1 at 6:00p. 
 
-A link to submit the rankings and paper will be emailed to you.
-
-Matched reflection paper
 
 *Team matches are done by 2/5 noon*
 
