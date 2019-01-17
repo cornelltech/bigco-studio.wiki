@@ -27,7 +27,7 @@ Framing the challenge & opportunity in BigCos. What advantages do BigCos have wh
 
 Readings:
 
-* "[Why Good Companies Fail to Thrive in Fast-Moving Industries](https://hbsp.harvard.edu/product/1713BC-PDF-ENG)" (Clayton Christensen)
+* "[Why Good Companies Fail to Thrive in Fast-Moving Industries](https://github.com/cornelltech/bigco-studio/blob/master/innovators%20dilemma.pdf)" (Clayton Christensen)
 
 # **Culture and organization (January 31)**
 _Bradley Horowitz on campus_
