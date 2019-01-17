@@ -70,9 +70,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 *Team matches are done by 2/5 noon*
 
-- After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your team's makeup could help you navigate within your matched companies org structure to be successful.
-
-**DUE by Friday, 2/7 by 3:00p.**
+- After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your team's makeup could help you navigate within your matched companies org structure to be successful. **DUE by Friday, 2/7 by 3:00p.**
 
  **Developing and selling your pitch (February 7)**
 
@@ -83,6 +81,18 @@ Possible readings:
 * "[What is Amazon’s approach to product development and product management?](https://www.quora.com/What-is-Amazons-approach-to-product-development-and-product-management)" (Quora answer from former PM at Amazon and current PM at Airbnb which outlines “work backwards,” ie. write press release first approach)
 
 * [How does Amazon stay at Day One?](https://www.forbes.com/sites/innovatorsdna/2017/08/08/how-does-amazon-stay-at-day-one/)
+
+**HOMEWORK:**
+Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+
+Your Bi-Weekly email should include:
+-  Team Info: Name & ID Number
+-  Startup Pitch: Pitch for your product
+-  Weeks Behind: Outline what has your team accomplished
+-  Key Takeaways: What are some key takeaways your team has learned in the past weeks
+-  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
+-  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+**DUE by Monday, 2/11 by 11:00p.**
 
 # **Sprint 1 (February 14 & 15)**
 _Bradley Horowitz on campus_
@@ -123,6 +133,18 @@ Possible readings
 * "[A Wise Man Leaves Facebook,](https://www.nytimes.com/2018/09/27/opinion/facebook-instagram-systrom.html)" Kara Swisher (about Kevin Systrom of Instagram leaving Facebook)
 
 * [CIA Simple Sabotage Field Manual](https://www.cia.gov/news-information/featured-story-archive/2012-featured-story-archive/simple-sabotage.html) (1944)
+
+**HOMEWORK:**
+Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+
+Your Bi-Weekly email should include:
+-  Team Info: Name & ID Number
+-  Startup Pitch: Pitch for your product
+-  Weeks Behind: Outline what has your team accomplished
+-  Key Takeaways: What are some key takeaways your team has learned in the past weeks
+-  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
+-  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+**DUE by Monday, 3/4 by 11:00p.**
 
 # **Sprint 2 (March 14 & 15)**
 _Bradley Horowitz on campus_
@@ -166,19 +188,11 @@ Possible readings:
 
 BigCo life is full of activity that can be a distraction to building products. Some of these include re-orgs, budgeting, M&A that threatens to replace your product line and possibly team, competitive pressures, and even investor pressure. We will talk through these and how to think about them while staying focused on your work.
 
-# **"Spinning in" (April 11)**
+# **Sprint 3 (April 11 & 12)**
 _Bradley Horowitz on campus_
 
-How do you "spin in" your new product in a BigCo and make it durable and long-lasting? What happens when a disruptive product you've built internally needs to scale and you have to switch from being a "pirate" to a "captain"?
-
-# **The Art of Communication (April 18)**
-A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to communicate requirements, track work, articulate goals, show progress, communicate within team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of students' specific experiences in their projects that may be relevant to the topic.
-
-# **Sprint 3 (April 25 & 26)**
-_Bradley Horowitz on campus_
-
-*   3:30pm kickoff (4/25)
-*   3pm presentations, happy hour 5:00-6:30pm (4/26)
+*   3:30pm kickoff (4/11)
+*   3pm presentations, happy hour 5:00-6:30pm (4/12)
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Finalize Buildboard update with product narrative (140 characters max)
 *   Post Sprint 3 presentation to Buildboard
@@ -191,6 +205,26 @@ Show a Demo (no lo-fi) \
 Show validation \
 Show your strategy/tech  \
 Next steps
+
+# **"Spinning in" (April 18)**
+_Bradley Horowitz on campus_
+
+How do you "spin in" your new product in a BigCo and make it durable and long-lasting? What happens when a disruptive product you've built internally needs to scale and you have to switch from being a "pirate" to a "captain"?
+
+**HOMEWORK:**
+Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+
+Your Bi-Weekly email should include:
+-  Team Info: Name & ID Number
+-  Startup Pitch: Pitch for your product
+-  Weeks Behind: Outline what has your team accomplished
+-  Key Takeaways: What are some key takeaways your team has learned in the past weeks
+-  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
+-  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+**DUE by Monday, 4/15 by 11:00p.**
+
+# **The Art of Communication (April 25)**
+A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to communicate requirements, track work, articulate goals, show progress, communicate within the team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of the students' specific experiences in their projects that may be relevant to the topic.
 
 # **Final presentations (May 2)**
 _Bradley Horowitz on campus_
