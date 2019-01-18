@@ -36,6 +36,8 @@ Framing the challenge & opportunity in BigCos. What advantages do BigCos have wh
 **HOMEWORK:**
 - Read all BigCo Company 1-pagers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching. NOTE: During the company pitching, write down some key takeaways for each company as you will be required to submit a paper on your rankings.
 
+- Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
+
 # **Culture and organization (January 31)**
 _Bradley Horowitz on campus_
 
@@ -128,6 +130,10 @@ Lectures: 4:45p- 6:00p
 Crit: 6:15p- 7:25p
 
 In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability / accessibility, and others. 
+
+**HOMEWORK:**
+
+- Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
 # **Incubators, accelerators, and Brickhouses (February 28)**
 _Bradley Horowitz on campus_
@@ -234,7 +240,9 @@ Crit: 6:15p- 7:25p
 BigCo life is full of activity that can be a distraction to building products. Some of these include re-orgs, budgeting, M&A that threatens to replace your product line and possibly team, competitive pressures, and even investor pressure. We will talk through these and how to think about them while staying focused on your work.
 
 **HOMEWORK:**
-Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+- Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
+
+- Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
@@ -244,6 +252,7 @@ Your Bi-Weekly email should include:
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 **DUE by March, 3/25 by 11:00p.**
+
 
 # **Sprint 3 (April 11 & 12)**
 _Bradley Horowitz on campus_
@@ -275,7 +284,9 @@ Crit: 6:15p- 7:25p
 How do you "spin in" your new product in a BigCo and make it durable and long-lasting? What happens when a disruptive product you've built internally needs to scale and you have to switch from being a "pirate" to a "captain"?
 
 **HOMEWORK:**
-Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+- Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
+
+- Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
@@ -284,7 +295,6 @@ Your Bi-Weekly email should include:
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
-**DUE by Monday, 4/22 by 11:00p.**
 
 # **The Art of Communication (April 25)**
 
