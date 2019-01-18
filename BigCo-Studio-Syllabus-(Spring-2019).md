@@ -24,8 +24,8 @@ Crit: 6:15p- 7:25p
 # **Innovator’s Dilemma (January 24)**
 _Bradley Horowitz on campus_
 
-Team time: 3:20p- 4:35p
 Lectures: 4:45p- 6:00p
+
 
 Framing the challenge & opportunity in BigCos. What advantages do BigCos have when it comes to building successful products? What disadvantages?
 
