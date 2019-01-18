@@ -1,5 +1,3 @@
-_Note: This is a draft. If you have feedback (especially if you are a leader at a BigCo), please email us! We are very open to feedback and would love to hear from you. Read more about [BigCo Studio on the Cornell Tech web site](https://tech.cornell.edu/bigco/) or in [this blog post](https://blog.chaddickerson.com/2018/10/18/bigco-studio/) from one of the instructors._
-
 **BigCo Studio (TECH 5920)**
 
 **Spring 2019**
@@ -229,3 +227,7 @@ A BigCo fundamentally differs from a startup in how people communicate. Instead 
 _Bradley Horowitz on campus_
 
 Present your final product! You will present to your peers on this date and will be required to set up an appointment to present to your BigCo advisor as well.
+
+
+
+_Read more about [BigCo Studio on the Cornell Tech web site](https://tech.cornell.edu/bigco/) or in [this blog post](https://blog.chaddickerson.com/2018/10/18/bigco-studio/) from one of the instructors._
