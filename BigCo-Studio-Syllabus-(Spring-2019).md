@@ -146,6 +146,7 @@ Lectures: 4:45p- 6:00p
 Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB). In some companies, special divisions/teams are set up to focus on specific projects, often in a special office away from corporate HQ. What role do these types of efforts play in delivering products that matter? What works and doesn't work?
 
 **HOMEWORK:**
+
 Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
 
 Your Bi-Weekly email should include:
