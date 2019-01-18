@@ -119,6 +119,18 @@ _Bradley Horowitz on campus_
 
 Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB). In some companies, special divisions/teams are set up to focus on specific projects, often in a special office away from corporate HQ. What role do these types of efforts play in delivering products that matter? What works and doesn't work?
 
+**HOMEWORK:**
+Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+
+Your Bi-Weekly email should include:
+-  Team Info: Name & ID Number
+-  Startup Pitch: Pitch for your product
+-  Weeks Behind: Outline what has your team accomplished
+-  Key Takeaways: What are some key takeaways your team has learned in the past weeks
+-  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
+-  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+**DUE by Monday, 2/25 by 11:00p.**
+
 # **Cultural change (March 7)**
 
 What to do when things aren’t working. How to effectively challenge/change culture. Is your BigCo up to the innovation task? How do you know when it is time to pursue another project, work somewhere else, or just plain quit?
@@ -130,18 +142,6 @@ Possible readings
 * "[A Wise Man Leaves Facebook,](https://www.nytimes.com/2018/09/27/opinion/facebook-instagram-systrom.html)" Kara Swisher (about Kevin Systrom of Instagram leaving Facebook)
 
 * [CIA Simple Sabotage Field Manual](https://www.cia.gov/news-information/featured-story-archive/2012-featured-story-archive/simple-sabotage.html) (1944)
-
-**HOMEWORK:**
-Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
-
-Your Bi-Weekly email should include:
--  Team Info: Name & ID Number
--  Startup Pitch: Pitch for your product
--  Weeks Behind: Outline what has your team accomplished
--  Key Takeaways: What are some key takeaways your team has learned in the past weeks
--  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
--  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
-**DUE by Monday, 3/4 by 11:00p.**
 
 # **Sprint 2 (March 14 & 15)**
 _Bradley Horowitz on campus_
@@ -160,6 +160,18 @@ Show a Demo (no lo-fi) \
 Show validation  \
 Show your strategy \
 Next steps
+
+**HOMEWORK:**
+Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+
+Your Bi-Weekly email should include:
+-  Team Info: Name & ID Number
+-  Startup Pitch: Pitch for your product
+-  Weeks Behind: Outline what has your team accomplished
+-  Key Takeaways: What are some key takeaways your team has learned in the past weeks
+-  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
+-  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+**DUE by March, 3/18 by 11:00p.**
 
 # **The role of M&A and corporate VC (March 21)**
 
@@ -184,6 +196,18 @@ Possible readings:
 # **Hazards ahead!  (March 28)**
 
 BigCo life is full of activity that can be a distraction to building products. Some of these include re-orgs, budgeting, M&A that threatens to replace your product line and possibly team, competitive pressures, and even investor pressure. We will talk through these and how to think about them while staying focused on your work.
+
+**HOMEWORK:**
+Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+
+Your Bi-Weekly email should include:
+-  Team Info: Name & ID Number
+-  Startup Pitch: Pitch for your product
+-  Weeks Behind: Outline what has your team accomplished
+-  Key Takeaways: What are some key takeaways your team has learned in the past weeks
+-  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
+-  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+**DUE by March, 3/25 by 11:00p.**
 
 # **Sprint 3 (April 11 & 12)**
 _Bradley Horowitz on campus_
@@ -218,16 +242,31 @@ Your Bi-Weekly email should include:
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
-**DUE by Monday, 4/15 by 11:00p.**
+**DUE by Monday, 4/22 by 11:00p.**
 
 # **The Art of Communication (April 25)**
 A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to communicate requirements, track work, articulate goals, show progress, communicate within the team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of the students' specific experiences in their projects that may be relevant to the topic.
 
-# **Final presentations (May 2)**
+# **Final graded presentations (May 2)**
 _Bradley Horowitz on campus_
 
-Present your final product! You will present to your peers on this date and will be required to set up an appointment to present to your BigCo advisor as well.
+Present your final product! You will present to your peers (all members of the team _must_ be present) on this date and teams will be required to set up an appointment to present to your BigCo advisor.
 
+**TIME: TBD**
 
+DUE BEFORE YOUR PRESENTATION
+
+*   Final Product
+*   Final Deck
+*   Final Buildboard updates with all sprint presentations, HMW updated, product narrative updated, link to repos, and all grammar checked
+*   Team poster
+
+#### 
+**May 17: Open Studio**
+
+*   3:30pm-7:00pm
+
+### 
+**[Grading](https://github.com/cornelltech/bigco-studio/wiki/Grading)**
 
 _Read more about [BigCo Studio on the Cornell Tech web site](https://tech.cornell.edu/bigco/) or in [this blog post](https://blog.chaddickerson.com/2018/10/18/bigco-studio/) from one of the instructors._
