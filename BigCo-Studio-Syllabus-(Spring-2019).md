@@ -67,7 +67,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 *Team matches are done by 2/5 noon*
 
-- After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your team's makeup could help you navigate within your matched companies org structure to be successful. **DUE by Friday, 2/7 by 3:00p.**
+- After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your team's makeup could help you navigate within your matched companies org structure to be successful. **DUE by Friday, 2/7 by 12:00p.**
 
 # **Developing and selling your pitch (February 7)**
 
