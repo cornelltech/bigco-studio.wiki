@@ -1,6 +1,3 @@
-**Grading**
-
-
 Students are graded based on both their team's execution of their startup and on their individual performance:
 
 
