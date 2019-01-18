@@ -76,7 +76,10 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 # **Developing and selling your pitch (February 7)**
 
+Team time: 3:20p- 4:35p
+
 Lectures: 4:45p- 6:00p
+
 
 What/how to build. Now that you’ve been matched to a BigCo, it’s time to learn about your specific sponsor company. Who are you pitching to? What are you asking for? What does success look like? How do you get resources and attention for your project if/when no one seems to care? How do you do product discovery inside a BigCo where incentives across teams may not be aligned?
 
