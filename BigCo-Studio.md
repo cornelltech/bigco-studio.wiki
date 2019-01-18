@@ -1,9 +1,5 @@
 Welcome to the BigCo Studio wiki!
 
-**Kickoff slides**
-
-[Slides](https://docs.google.com/presentation/d/1GzwTZJ6UcDnoK4v9qnOpXf8CL7r7V6emJaPbD1LR7tc/edit)
-
 **Syllabus**
 
 [Syllabus for Spring 2019](https://github.com/cornelltech/bigco-studio/wiki/BigCo-Studio-Syllabus-(Spring-2019))
