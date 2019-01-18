@@ -39,6 +39,8 @@ Framing the challenge & opportunity in BigCos. What advantages do BigCos have wh
 # **Culture and organization (January 31)**
 _Bradley Horowitz on campus_
 
+Lectures: 4:45p- 6:00p
+
 Understanding culture and how organizations work is one of the keys to getting work done. In this class, we will cover: 
 
 * Vision/Mission/Strategy/Objectives: how companies articulate them (or don’t) and how that affects product development
@@ -73,7 +75,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 - After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your team's makeup could help you navigate within your matched companies org structure to be successful. **DUE by Thursday, 2/7 by 12:00p.**
 
 # **Developing and selling your pitch (February 7)**
-Team time: 3:20p- 4:35p
+
 Lectures: 4:45p- 6:00p
 
 What/how to build. Now that you’ve been matched to a BigCo, it’s time to learn about your specific sponsor company. Who are you pitching to? What are you asking for? What does success look like? How do you get resources and attention for your project if/when no one seems to care? How do you do product discovery inside a BigCo where incentives across teams may not be aligned?
@@ -117,7 +119,9 @@ Next steps
 
 # **Building for millions and billions (February 21)**
 Team time: 3:20p- 4:35p
+
 Lectures: 4:45p- 6:00p
+
 Crit: 6:15p- 7:25p
 
 In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability / accessibility, and others. 
@@ -126,7 +130,9 @@ In a startup, you hack something together and you ship it then see what happens.
 _Bradley Horowitz on campus_
 
 Team time: 3:20p- 4:35p
+
 Lectures: 4:45p- 6:00p
+
 
 Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB). In some companies, special divisions/teams are set up to focus on specific projects, often in a special office away from corporate HQ. What role do these types of efforts play in delivering products that matter? What works and doesn't work?
 
@@ -145,7 +151,9 @@ Your Bi-Weekly email should include:
 # **Cultural change (March 7)**
 
 Team time: 3:20p- 4:35p
+
 Lectures: 4:45p- 6:00p
+
 
 What to do when things aren’t working. How to effectively challenge/change culture. Is your BigCo up to the innovation task? How do you know when it is time to pursue another project, work somewhere else, or just plain quit?
 
@@ -190,7 +198,9 @@ Your Bi-Weekly email should include:
 # **The role of M&A and corporate VC (March 21)**
 
 Team time: 3:20p- 4:35p
+
 Lectures: 4:45p- 6:00p
+
 
 Should you consider buying instead of building? In this lecture, we’ll explore:
 
@@ -213,7 +223,9 @@ Possible readings:
 # **Hazards ahead!  (March 28)**
 
 Team time: 3:20p- 4:35p
+
 Lectures: 4:45p- 6:00p
+
 Crit: 6:15p- 7:25p
 
 BigCo life is full of activity that can be a distraction to building products. Some of these include re-orgs, budgeting, M&A that threatens to replace your product line and possibly team, competitive pressures, and even investor pressure. We will talk through these and how to think about them while staying focused on your work.
@@ -252,7 +264,9 @@ Next steps
 _Bradley Horowitz on campus_
 
 Team time: 3:20p- 4:35p
+
 Lectures: 4:45p- 6:00p
+
 Crit: 6:15p- 7:25p
 
 How do you "spin in" your new product in a BigCo and make it durable and long-lasting? What happens when a disruptive product you've built internally needs to scale and you have to switch from being a "pirate" to a "captain"?
@@ -272,7 +286,9 @@ Your Bi-Weekly email should include:
 # **The Art of Communication (April 25)**
 
 Team time: 3:20p- 4:35p
+
 Lectures: 4:45p- 6:00p
+
 
 A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to communicate requirements, track work, articulate goals, show progress, communicate within the team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of the students' specific experiences in their projects that may be relevant to the topic.
 
