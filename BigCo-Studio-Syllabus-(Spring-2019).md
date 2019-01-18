@@ -67,7 +67,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 *Team matches are done by 2/5 noon*
 
-- After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your team's makeup could help you navigate within your matched companies org structure to be successful. **DUE by Friday, 2/7 by 12:00p.**
+- After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your team's makeup could help you navigate within your matched companies org structure to be successful. **DUE by Thursday, 2/7 by 12:00p.**
 
 # **Developing and selling your pitch (February 7)**
 
@@ -80,7 +80,7 @@ Possible readings:
 * [How does Amazon stay at Day One?](https://www.forbes.com/sites/innovatorsdna/2017/08/08/how-does-amazon-stay-at-day-one/)
 
 **HOMEWORK:**
-Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu. **DUE by Monday, 2/11 by 11:00p.**
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
@@ -89,7 +89,7 @@ Your Bi-Weekly email should include:
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
-**DUE by Monday, 2/11 by 11:00p.**
+
 
 # **Sprint 1 (February 14 & 15)**
 _Bradley Horowitz on campus_
@@ -98,7 +98,7 @@ _Bradley Horowitz on campus_
 *   3pm presentations, party 5:00-6:30pm (2/14)
 *   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class 
-*   Upload Sprint 1 Presentation and add to Buildboard
+*   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
 
 **Requirements**: 4 mins 
 
