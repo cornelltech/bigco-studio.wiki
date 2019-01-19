@@ -33,7 +33,7 @@ Framing the challenge & opportunity in BigCos. What advantages do BigCos have wh
 
 * "[Why Good Companies Fail to Thrive in Fast-Moving Industries](https://github.com/cornelltech/bigco-studio/blob/master/innovators%20dilemma.pdf)" (Clayton Christensen)
 
-**HOMEWORK:**
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 - Read all BigCo Company 1-pagers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching. NOTE: During the company pitching, write down some key takeaways for each company as you will be required to submit a paper on your rankings.
 
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
@@ -69,7 +69,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 * [At Netflix, Radical Transparency and Blunt Firings Unsettle the Ranks: Buzzwords and anxiety fill the hallways as Hollywood giant tries to maintain a winning culture amid breakneck growth](https://www.wsj.com/articles/at-netflix-radical-transparency-and-blunt-firings-unsettle-the-ranks-1540497174 ) (WSJ, October 26, 2018)
 
-**HOMEWORK:**
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 - Rank all companies for team matching and submit a team reflection one-pager detailing why your team has chosen to rank the companies this way. This paper should give insights on the team's interests and what you want to achieve as a team. A link to submit the rankings and paper will be emailed to you. **DUE by Friday, 2/1 by 6:00p.**
 
 *Team matches are done by 2/5 noon*
@@ -91,7 +91,7 @@ Possible readings:
 
 * [How does Amazon stay at Day One?](https://www.forbes.com/sites/innovatorsdna/2017/08/08/how-does-amazon-stay-at-day-one/)
 
-**HOMEWORK:**
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu. **DUE by Monday, 2/11 by 11:00p.**
 
 Your Bi-Weekly email should include:
@@ -131,8 +131,7 @@ Crit: 6:15p- 7:25p
 
 In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability / accessibility, and others. 
 
-**HOMEWORK:**
-
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
 # **Incubators, accelerators, and Brickhouses (February 28)**
@@ -145,8 +144,7 @@ Lectures: 4:45p- 6:00p
 
 Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB). In some companies, special divisions/teams are set up to focus on specific projects, often in a special office away from corporate HQ. What role do these types of efforts play in delivering products that matter? What works and doesn't work?
 
-**HOMEWORK:**
-
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
 
 Your Bi-Weekly email should include:
@@ -193,7 +191,7 @@ Show validation  \
 Show your strategy \
 Next steps
 
-**HOMEWORK:**
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
 
 Your Bi-Weekly email should include:
@@ -232,7 +230,7 @@ Possible readings:
 
 * [Corporate venture investment climbs higher throughout 2018](https://techcrunch.com/2018/09/22/corporate-venture-investment-climbs-higher-throughout-2018/ )
 
-**HOMEWORK:**
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 - Submit your team's Tech in deck and repo link.
 **DUE by March, 3/21 by 1:00p.**
 
@@ -246,7 +244,7 @@ Crit: 6:15p- 7:25p
 
 BigCo life is full of activity that can be a distraction to building products. Some of these include re-orgs, budgeting, M&A that threatens to replace your product line and possibly team, competitive pressures, and even investor pressure. We will talk through these and how to think about them while staying focused on your work.
 
-**HOMEWORK:**
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
 - Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
@@ -290,7 +288,7 @@ Crit: 6:15p- 7:25p
 
 How do you "spin in" your new product in a BigCo and make it durable and long-lasting? What happens when a disruptive product you've built internally needs to scale and you have to switch from being a "pirate" to a "captain"?
 
-**HOMEWORK:**
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
 - Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
@@ -313,7 +311,7 @@ Tech in Group 2: 6:00p- 7:15p
 
 A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to communicate requirements, track work, articulate goals, show progress, communicate within the team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of the students' specific experiences in their projects that may be relevant to the topic.
 
-**HOMEWORK:**
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 - Submit your team's Tech in deck and repo link.
 **DUE by March, 3/21 by 1:00p.**
 
