@@ -178,8 +178,8 @@ Possible readings
 # **Sprint 2 (March 14 & 15)**
 _Bradley Horowitz on campus_
 
-*   4pm kickoff (3/22)
-*   5-6:30pm presentations, party 6:30-7:30pm (3/23)
+*   4pm kickoff (3/14)
+*   5-6:30pm presentations, party 6:30-7:30pm (3/15)
 *   Update the Buildboard with product narrative (140 characters max)
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Post Sprint 2 Presentation to Buildboard and sheet
@@ -207,9 +207,11 @@ Your Bi-Weekly email should include:
 
 # **The role of M&A and corporate VC (March 21)**
 
-Team time: 3:20p- 4:35p
+Tech in Group 1: 3:20p- 4:35p
 
 Lectures: 4:45p- 6:00p
+
+Tech in Group 2: 6:00p- 7:15p
 
 
 Should you consider buying instead of building? In this lecture, we’ll explore:
@@ -229,6 +231,10 @@ Possible readings:
 * [Entrepreneurs: It’s time to put corporate VCs back on your short list](https://techcrunch.com/2018/09/19/entrepreneurs-its-time-to-put-corporate-vcs-back-on-your-short-list-were-not-all-the-same/) (Gil Beyda, Comcast Ventures)
 
 * [Corporate venture investment climbs higher throughout 2018](https://techcrunch.com/2018/09/22/corporate-venture-investment-climbs-higher-throughout-2018/ )
+
+**HOMEWORK:**
+- Submit your team's Tech in deck and repo link.
+**DUE by March, 3/21 by 1:00p.**
 
 # **Hazards ahead!  (March 28)**
 
@@ -299,12 +305,17 @@ Your Bi-Weekly email should include:
 
 # **The Art of Communication (April 25)**
 
-Team time: 3:20p- 4:35p
+Tech in Group 1: 3:20p- 4:35p
 
 Lectures: 4:45p- 6:00p
 
+Tech in Group 2: 6:00p- 7:15p
 
 A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to communicate requirements, track work, articulate goals, show progress, communicate within the team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of the students' specific experiences in their projects that may be relevant to the topic.
+
+**HOMEWORK:**
+- Submit your team's Tech in deck and repo link.
+**DUE by March, 3/21 by 1:00p.**
 
 # **Final graded presentations (May 2)**
 _Bradley Horowitz on campus_
