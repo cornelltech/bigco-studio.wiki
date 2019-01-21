@@ -70,8 +70,10 @@ Understanding culture and how organizations work is one of the keys to getting w
 * Steven Sinofsky: [Functional vs. Unit Organizations](https://medium.learningbyshipping.com/functional-versus-unit-organizations-6b82bfbaa57)
 * Andy Grove (Chapters 7, 8, and 9 in *High Output Management* about centralization vs. decentralization)
 
+**Optional reading for those who want to go deeper**
+*[Organizational Culture and Leadership], By Edgar Schein (https://www.wiley.com/en-us/Organizational+Culture+and+Leadership%2C+5th+Edition-p-9781119212041)
 
-
+http://www.sidewaysthoughts.com/blog/2010/11/organisational-culture-defined-courtesy-of-edgar-schein/
 
 
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
