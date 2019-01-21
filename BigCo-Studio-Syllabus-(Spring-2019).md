@@ -71,9 +71,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 * Andy Grove (Chapters 7, 8, and 9 in *High Output Management* about centralization vs. decentralization)
 
 **Optional reading for those who want to go deeper**
-*[Organizational Culture and Leadership], By Edgar Schein (https://www.wiley.com/en-us/Organizational+Culture+and+Leadership%2C+5th+Edition-p-9781119212041)
-
-http://www.sidewaysthoughts.com/blog/2010/11/organisational-culture-defined-courtesy-of-edgar-schein/
+*[Organizational Culture and Leadership](https://www.wiley.com/en-us/Organizational+Culture+and+Leadership%2C+5th+Edition-p-9781119212041), By Edgar Schein. This [blog post](http://www.sidewaysthoughts.com/blog/2010/11/organisational-culture-defined-courtesy-of-edgar-schein/)has a decent summary/intro.
 
 
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
