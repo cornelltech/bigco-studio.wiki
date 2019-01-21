@@ -133,9 +133,6 @@ Crit: 6:15p- 7:25p
 
 In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability / accessibility, and others. 
 
-**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
-
-- Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
 # **Incubators, accelerators, and Brickhouses (February 28)**
 _Bradley Horowitz on campus_
@@ -148,7 +145,10 @@ Lectures: 4:45p- 6:00p
 Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB). In some companies, special divisions/teams are set up to focus on specific projects, often in a special office away from corporate HQ. What role do these types of efforts play in delivering products that matter? What works and doesn't work?
 
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
-Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+
+- Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
+
+- Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
