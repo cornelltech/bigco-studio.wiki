@@ -79,7 +79,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 *Team matches are done by 2/5 noon*
 
-- After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your team's makeup could help you navigate within your matched companies org structure to be successful. **DUE by Thursday, 2/7 by 12:00p.**
+- After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, objectives, and organizational structure. Conclude with takeaways on how your team's makeup could help you navigate within your matched company's org structure to be successful. **DUE by Thursday, 2/7 by 12:00p.**
 
 # **Developing and selling your pitch (February 7)**
 
@@ -87,14 +87,14 @@ Team time: 3:20p- 4:35p
 
 Lectures: 4:45p- 6:00p
 
-
-What/how to build. Now that you’ve been matched to a BigCo, it’s time to learn about your specific sponsor company. Who are you pitching to? What are you asking for? What does success look like? How do you get resources and attention for your project if/when no one seems to care? How do you do product discovery inside a BigCo where incentives across teams may not be aligned?
+What/how to build. Now that you’ve been matched to a BigCo, it’s time to learn about your specific sponsor company. Who are you pitching to? Does your company have a particular format they use when teams are pitching product ideas and, if so, how do you leverage it? What does success look like? How do you get resources and attention for your project if/when no one seems to care? How do you do product discovery inside a BigCo where incentives across teams may not be aligned?
 
 Readings:
 
+* "[How to Blow a Presentation to the C-Suite](https://hbr.org/2018/10/how-to-blow-a-presentation-to-the-c-suite)"
+* "[From vision to values: the importance of defining your core](https://www.linkedin.com/pulse/20121029044359-22330283-to-manage-hyper-growth-get-your-launch-trajectory-right/)," Jeff Weiner, LinkedIn CEO
 * "[What is Amazon’s approach to product development and product management?](https://www.quora.com/What-is-Amazons-approach-to-product-development-and-product-management)" (Quora answer from former PM at Amazon and current PM at Airbnb which outlines “work backwards,” ie. write press release first approach)
-
-* [How does Amazon stay at Day One?](https://www.forbes.com/sites/innovatorsdna/2017/08/08/how-does-amazon-stay-at-day-one/)
+* [How does Amazon stay at Day One?](https://www.forbes.com/sites/innovatorsdna/2017/08/08/how-does-amazon-stay-at-day-one/) - another explanation of "working backwards"
 
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 
