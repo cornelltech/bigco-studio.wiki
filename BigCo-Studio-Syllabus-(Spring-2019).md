@@ -70,7 +70,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 **Optional reading for those who want to go deeper**
 
-*[Organizational Culture and Leadership](https://www.wiley.com/en-us/Organizational+Culture+and+Leadership%2C+5th+Edition-p-9781119212041), By Edgar Schein. This [blog post](http://www.sidewaysthoughts.com/blog/2010/11/organisational-culture-defined-courtesy-of-edgar-schein/) has a decent summary/intro.
+*[Organizational Culture and Leadership]*(https://www.wiley.com/en-us/Organizational+Culture+and+Leadership%2C+5th+Edition-p-9781119212041), By Edgar Schein. This [blog post](http://www.sidewaysthoughts.com/blog/2010/11/organisational-culture-defined-courtesy-of-edgar-schein/) has a decent summary/intro.
 
 
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
