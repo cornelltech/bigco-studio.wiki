@@ -45,17 +45,15 @@ Lectures: 4:45p- 6:00p
 
 Understanding culture and how organizations work is one of the keys to getting work done. In this class, we will cover: 
 
+**Culture**
+* What is culture and why is it important?
 * Vision/Mission/Strategy/Objectives: how companies articulate them (or don’t) and how that affects product development
 
-* Structure of big companies (PA’s, Focus Areas, Business Units)
-
-* Operating capital v. balance sheet capital
-
-* Pendulum of centralized vs. decentralized
-
+**Org Structure**
+* Structure of big companies (Business units, functional orgs, hybrid organizations)
+* Centralization and decentralization
 * Roles of Corp Dev, Biz Dev, Research, Product Teams in innovation
-
-* Decision-making culture - how are decisions made?
+* Decision-making: where org structure and culture intersect. How are decisions made?
 
 ***BigCo Company pitches at 6:00p in Tata 141 followed by reception and networking***
 
@@ -68,7 +66,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 **Readings on Org Structure:**
 
 * Steven Sinofsky: [Functional vs. Unit Organizations](https://medium.learningbyshipping.com/functional-versus-unit-organizations-6b82bfbaa57)
-* Andy Grove (Chapters 7, 8, and 9 in *High Output Management* about centralization vs. decentralization)
+* *High Output Management*, Andy Grove (Chapter 7, The Breakfast Factory Goes International, Chapter 8, Hybrid Organizations, and Chapter 9, Dual Reporting)
 
 **Optional reading for those who want to go deeper**
 *[Organizational Culture and Leadership](https://www.wiley.com/en-us/Organizational+Culture+and+Leadership%2C+5th+Edition-p-9781119212041), By Edgar Schein. This [blog post](http://www.sidewaysthoughts.com/blog/2010/11/organisational-culture-defined-courtesy-of-edgar-schein/)has a decent summary/intro.
