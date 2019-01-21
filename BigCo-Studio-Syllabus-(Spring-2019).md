@@ -232,6 +232,7 @@ Possible readings:
 
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 - Submit your team's Tech in deck and repo link.
+- 3-5 Takeaways from your Tech in session. What are the plans to build your product in the next 2 weeks?
 **DUE by March, 3/21 by 1:00p.**
 
 # **Hazards ahead!  (March 28)**
@@ -313,6 +314,7 @@ A BigCo fundamentally differs from a startup in how people communicate. Instead 
 
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 - Submit your team's Tech in deck and repo link.
+- 3-5 Takeaways from your Tech in session. What are the plans to build your final alpha product by 5/2?
 **DUE by March, 3/21 by 1:00p.**
 
 # **Final graded presentations (May 2)**
