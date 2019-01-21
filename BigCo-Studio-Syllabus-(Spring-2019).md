@@ -86,7 +86,7 @@ Lectures: 4:45p- 6:00p
 
 What/how to build. Now that you’ve been matched to a BigCo, it’s time to learn about your specific sponsor company. Who are you pitching to? What are you asking for? What does success look like? How do you get resources and attention for your project if/when no one seems to care? How do you do product discovery inside a BigCo where incentives across teams may not be aligned?
 
-Possible readings:
+Readings:
 
 * "[What is Amazon’s approach to product development and product management?](https://www.quora.com/What-is-Amazons-approach-to-product-development-and-product-management)" (Quora answer from former PM at Amazon and current PM at Airbnb which outlines “work backwards,” ie. write press release first approach)
 
@@ -168,7 +168,7 @@ Lectures: 4:45p- 6:00p
 
 What to do when things aren’t working. How to effectively challenge/change culture. Is your BigCo up to the innovation task? How do you know when it is time to pursue another project, work somewhere else, or just plain quit?
 
-Possible readings
+Readings
 
 * Peter Drucker, "Don’t Change Corporate Culture, Use it!" (WSJ, March 28, 1991)
 
@@ -225,7 +225,7 @@ Should you consider buying instead of building? In this lecture, we’ll explore
 
 * Corporate venture investing
 
-Possible readings: 
+Readings: 
 
 * [M&A: Expectations in Venture Integration](https://medium.learningbyshipping.com/vi-803491cd8c86) (Steven Sinofsky)
 
