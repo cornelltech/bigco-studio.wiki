@@ -9,7 +9,7 @@ Students are graded based on both their team's execution of their startup and on
     *   Peer feedback (15%)
     *   Adherence to [Studio Policies](https://github.com/cornelltech/studio/wiki/Studio-Policies) (10%)
 
-**Things to note about your grade:**
+**Class policies:**
 
 
 
