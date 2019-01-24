@@ -65,7 +65,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 **Readings on Org Structure:**
 
 * Steven Sinofsky: [Functional vs. Unit Organizations](https://medium.learningbyshipping.com/functional-versus-unit-organizations-6b82bfbaa57)
-* *High Output Management*, Andy Grove 
+* *High Output Management*, Andy Grove
 - [Chapter 7, The Breakfast Factory Goes International](https://confluence.cornell.edu/download/attachments/365667962/chapter%207.pdf?api=v2)
 - [Chapter 8, Hybrid Organizations](https://confluence.cornell.edu/download/attachments/365667962/chapter%208.pdf?api=v2)
 - [Chapter 9, Dual Reporting](https://confluence.cornell.edu/download/attachments/365667962/chapter%209.pdf?api=v2)
