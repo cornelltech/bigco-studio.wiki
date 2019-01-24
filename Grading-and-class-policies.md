@@ -14,6 +14,7 @@ Students are graded based on both their team's execution of their startup and on
 
 
 *   No cell phones or laptops (take notes in a notebook)
+*   We expect you to have completed all required readings before the lecture. We will not always review the material in detail and will teach as if you've read it. 
 *   Attendance is mandatory. If you miss class, homework, quizzes, and do not complete the make-up assignment your final grade will drop a one-half letter grade (A drops to B+, B drops to C+, etc.)
 *   If you miss any class, homework, or quizzes quiz _for any reason_, you can make up 2 classes by completing an optional make-up assignment
 *   You do not need to share why you missed class with the instructor or ask for an excused absence, just ask for and complete a make-up assignment to receive full credit for the absent by emailing professors, cc your class grader +  Khoa
