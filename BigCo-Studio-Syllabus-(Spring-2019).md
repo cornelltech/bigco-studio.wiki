@@ -19,7 +19,7 @@ Readings listed in week-by-week schedule
 Thursdays 
 Team time: 3:20p- 4:35p \
 Lectures: 4:45p- 6:00p \
-Crit: 6:15p- 7:25p \
+Crit: 6:15p- 7:25p 
 
 # **Innovator’s Dilemma (January 24)**
 _Bradley Horowitz on campus_
