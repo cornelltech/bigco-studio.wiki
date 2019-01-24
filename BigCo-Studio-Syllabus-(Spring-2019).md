@@ -90,7 +90,7 @@ Team time: 3:20p- 4:35p
 
 Lectures: 4:45p- 6:00p
 
-What/how to build. Now that you’ve been matched to a BigCo, it’s time to learn about your specific sponsor company. Who are you pitching to? Does your company have a particular format they use when teams are pitching product ideas and, if so, how do you leverage it? What does success look like? How do you get resources and attention for your project if/when no one seems to care? How do you do product discovery inside a BigCo where incentives across teams may not be aligned?
+In the VC-backed startup world, there is a relatively well-defined formula for pitch decks when fundraising. In BigCos, pitches vary across companies. Now that you’ve been matched to a BigCo, it’s time to learn about your specific sponsor company and how ideas are "sold" in their environment. Who are you pitching to? Does your BigCo advisor have a particular format they use when teams are pitching product ideas and, if so, how do you leverage it? What does success look like for your BigCo partner and how do you articulate the impact you are striving to deliver? How do you get resources and attention for your project? How do you do product discovery inside a BigCo where incentives across teams may not be aligned?
 
 Readings:
 
