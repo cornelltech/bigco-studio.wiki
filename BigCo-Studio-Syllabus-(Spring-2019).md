@@ -41,7 +41,8 @@ Framing the challenge & opportunity in BigCos. What advantages do BigCos have wh
 # **Culture and organization (January 31)**
 _Bradley Horowitz on campus_
 
-Lectures: 4:45p- 6:00p
+Lectures: 4:45p- 6:00p in Tata 141
+Company Pitches: 6:10p in the Bloomberg Auditorium followed by reception and networking in Bloomberg 161/165 (required for all BigCo Studio students)
 
 Understanding culture and how organizations work is one of the keys to getting work done. In this class, we will cover: 
 
@@ -55,7 +56,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 * Roles of Corp Dev, Biz Dev, Research, Product Teams in innovation
 * Decision-making: where org structure and culture intersect. How are decisions made?
 
-***BigCo Company pitches at 6:00p in Tata 141 followed by reception and networking***
+***BigCo Company pitches at 6:00p in the Bloomberg Auditorium followed by reception and networking in Bloomberg 161/165***
 
 **Readings on Culture:**
 
