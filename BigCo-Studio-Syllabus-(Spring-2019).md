@@ -35,7 +35,7 @@ Framing the challenge & opportunity in BigCos. What advantages do BigCos have wh
 
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 
-- Read all BigCo Company 1-pagers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching. NOTE: During the company pitching, write down some key takeaways for each company as you will be required to submit a paper on your rankings.
+- Read all BigCo Company 1-pagers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching. NOTE: During the company pitching, write down some key takeaways for each company as you will be required to submit a paper on your rankings. **_1-Pagers will be sent on Monday, 1/28 by Leandra._**
 
 
 # **Culture and organization (January 31)**
