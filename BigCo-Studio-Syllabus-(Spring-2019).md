@@ -61,6 +61,8 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 * [The Curse of Culture](https://stratechery.com/2016/the-curse-of-culture/), by Ben Thompson
 * "[From vision to values: the importance of defining your core](https://www.linkedin.com/pulse/20121029044359-22330283-to-manage-hyper-growth-get-your-launch-trajectory-right/)," Jeff Weiner at LinkedIn
+* Culture clash: Facebook and WhatsApp - [WhatsApp Cofounder Brian Acton Gives The Inside Story On #DeleteFacebook And Why He Left $850 Million Behind](https://www.forbes.com/sites/parmyolson/2018/09/26/exclusive-whatsapp-cofounder-brian-acton-gives-the-inside-story-on-deletefacebook-and-why-he-left-850-million-behind/#62d386a53f20)
+* Culture clash: Flickr and Yahoo -[What's next for Flickr after Yahoo's sale?](https://www.theguardian.com/technology/2016/jul/25/yahoo-moves-next-for-flickr)
 
 **Readings on Org Structure:**
 
