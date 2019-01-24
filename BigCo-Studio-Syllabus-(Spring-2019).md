@@ -59,8 +59,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 **Readings on Culture:**
 
-* [The Curse of Culture](https://stratechery.com/2016/the-curse-of-culture/)
-* [At Netflix, Radical Transparency and Blunt Firings Unsettle the Ranks: Buzzwords and anxiety fill the hallways as Hollywood giant tries to maintain a winning culture amid breakneck growth](https://www.wsj.com/articles/at-netflix-radical-transparency-and-blunt-firings-unsettle-the-ranks-1540497174 ) (WSJ, October 26, 2018)
+* [The Curse of Culture](https://stratechery.com/2016/the-curse-of-culture/), by Ben Thompson
 * "[From vision to values: the importance of defining your core](https://www.linkedin.com/pulse/20121029044359-22330283-to-manage-hyper-growth-get-your-launch-trajectory-right/)," Jeff Weiner at LinkedIn
 
 **Readings on Org Structure:**
@@ -74,6 +73,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 **Optional reading for those who want to go deeper**
 
 *[Organizational Culture and Leadership](https://www.wiley.com/en-us/Organizational+Culture+and+Leadership%2C+5th+Edition-p-9781119212041)*, By Edgar Schein. This [blog post](http://www.sidewaysthoughts.com/blog/2010/11/organisational-culture-defined-courtesy-of-edgar-schein/) has a decent summary/intro.
+* [At Netflix, Radical Transparency and Blunt Firings Unsettle the Ranks: Buzzwords and anxiety fill the hallways as Hollywood giant tries to maintain a winning culture amid breakneck growth](https://www.wsj.com/articles/at-netflix-radical-transparency-and-blunt-firings-unsettle-the-ranks-1540497174 ) (WSJ, October 26, 2018)
 
 
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
@@ -82,7 +82,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 *Team matches are done by 2/5 noon*
 
-- After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's culture, vision, mission, strategy, objectives, and organizational structure. Conclude with takeaways on how your team's makeup could help you navigate within your matched company's org structure to be successful. **DUE by Thursday, 2/7 by 12:00p.**
+- After your team has been matched with a company. Write a reflection 2-page paper that summarizes your team's understanding of the company's organizational structure, culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your plans to navigate within your matched company's org structure to be successful. **DUE by Thursday, 2/7 by 12:00p.**
 
 # **Developing and selling your pitch (February 7)**
 
