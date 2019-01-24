@@ -42,7 +42,7 @@ Framing the challenge & opportunity in BigCos. What advantages do BigCos have wh
 _Bradley Horowitz on campus_
 
 Lectures: 4:45p- 6:00p in Tata 141
-Company Pitches: 6:10p in the Bloomberg Auditorium followed by reception and networking in Bloomberg 161/165 (required for all BigCo Studio students)
+Company Pitches: 6:00p in the Bloomberg Auditorium followed by reception and networking in Bloomberg 161/165 (required for all BigCo Studio students)
 
 Understanding culture and how organizations work is one of the keys to getting work done. In this class, we will cover: 
 
