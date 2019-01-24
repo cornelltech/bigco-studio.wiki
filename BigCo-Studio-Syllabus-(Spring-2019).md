@@ -16,7 +16,7 @@ Readings listed in week-by-week schedule
 
 **Class Times:**
 
-Thursdays 
+Thursdays  \
 Team time: 3:20p- 4:35p \
 Lectures: 4:45p- 6:00p \
 Crit: 6:15p- 7:25p 
