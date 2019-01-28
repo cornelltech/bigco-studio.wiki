@@ -79,7 +79,8 @@ Understanding culture and how organizations work is one of the keys to getting w
 * [At Netflix, Radical Transparency and Blunt Firings Unsettle the Ranks: Buzzwords and anxiety fill the hallways as Hollywood giant tries to maintain a winning culture amid breakneck growth](https://www.wsj.com/articles/at-netflix-radical-transparency-and-blunt-firings-unsettle-the-ranks-1540497174 ) (WSJ, October 26, 2018)
 
 
-**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
+_Homeworks are team-based unless specified otherwise._
 
 - Rank all companies for team matching and submit a team reflection one-pager detailing why your team has chosen to rank the companies this way. This paper should give insights on the team's interests and what you want to achieve as a team. A link to submit the rankings and paper will be emailed to you. **DUE by Friday, 2/1 by 6:00p.**
 
