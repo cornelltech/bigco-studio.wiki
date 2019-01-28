@@ -103,7 +103,8 @@ Readings:
 * "[What is Amazon’s approach to product development and product management?](https://www.quora.com/What-is-Amazons-approach-to-product-development-and-product-management)" (Quora answer from former PM at Amazon and current PM at Airbnb which outlines “work backwards,” ie. write press release first approach)
 * [How does Amazon stay at Day One?](https://www.forbes.com/sites/innovatorsdna/2017/08/08/how-does-amazon-stay-at-day-one/) - another explanation of "working backwards"
 
-**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
+_Homeworks are team-based unless specified otherwise._
 
 Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu. **DUE by Monday, 2/11 by 11:00p.**
 
@@ -155,7 +156,8 @@ Lectures: 4:45p- 6:00p
 
 Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB). In some companies, special divisions/teams are set up to focus on specific projects, often in a special office away from corporate HQ. What role do these types of efforts play in delivering products that matter? What works and doesn't work?
 
-**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
+_Homeworks are team-based unless specified otherwise._
 
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
@@ -205,7 +207,9 @@ Show validation  \
 Show your strategy \
 Next steps
 
-**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
+_Homeworks are team-based unless specified otherwise._
+
 Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
 
 Your Bi-Weekly email should include:
@@ -244,7 +248,9 @@ Readings:
 
 * [Corporate venture investment climbs higher throughout 2018](https://techcrunch.com/2018/09/22/corporate-venture-investment-climbs-higher-throughout-2018/ )
 
-**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
+_Homeworks are team-based unless specified otherwise._
+
 - Submit your team's Tech in deck and repo link.
 - 3-5 Takeaways from your Tech in session. What are the plans to build your product in the next 2 weeks?
 **DUE by March, 3/21 by 1:00p.**
@@ -259,7 +265,9 @@ Crit: 6:15p- 7:25p
 
 BigCo life is full of activity that can be a distraction to building products. Some of these include re-orgs, budgeting, M&A that threatens to replace your product line and possibly team, competitive pressures, and even investor pressure. We will talk through these and how to think about them while staying focused on your work.
 
-**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
+_Homeworks are team-based unless specified otherwise._
+
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
 - Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
@@ -302,7 +310,9 @@ Crit: 6:15p- 7:25p
 
 How do you "spin in" your new product in a BigCo and make it durable and long-lasting? What happens when a disruptive product you've built internally needs to scale and you have to switch from being a "pirate" to a "captain"?
 
-**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
+_Homeworks are team-based unless specified otherwise._
+
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
 - Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
@@ -326,7 +336,9 @@ Tech in Group 2: 6:00p- 7:15p
 
 A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to communicate requirements, track work, articulate goals, show progress, communicate within the team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of the students' specific experiences in their projects that may be relevant to the topic.
 
-**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
+**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
+_Homeworks are team-based unless specified otherwise._
+
 - Submit your team's Tech in deck and repo link.
 - 3-5 Takeaways from your Tech in session. What are the plans to build your final alpha product by 5/2?
 **DUE by March, 3/21 by 1:00p.**
