@@ -292,7 +292,6 @@ Show your strategy/tech  \
 Next steps
 
 # **"Spinning in" (April 18)**
-_Bradley Horowitz on campus_
 
 Team time: 3:20p- 4:35p
 
@@ -316,6 +315,7 @@ Your Bi-Weekly email should include:
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 
 # **The Art of Communication (April 25)**
+_Bradley Horowitz on campus_
 
 Tech in Group 1: 3:20p- 4:35p
 
