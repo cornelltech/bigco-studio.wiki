@@ -75,7 +75,8 @@ Understanding culture and how organizations work is one of the keys to getting w
 
 **Optional reading for those who want to go deeper**
 
-* [Organizational Culture and Leadership](https://www.wiley.com/en-us/Organizational+Culture+and+Leadership%2C+5th+Edition-p-9781119212041)*, By Edgar Schein. This [blog post](http://www.sidewaysthoughts.com/blog/2010/11/organisational-culture-defined-courtesy-of-edgar-schein/) has a decent summary/intro.
+* [Organizational Culture and Leadership](https://www.wiley.com/en-us/Organizational+Culture+and+Leadership%2C+5th+Edition-p-9781119212041), By Edgar Schein. This [blog post](http://www.sidewaysthoughts.com/blog/2010/11/organisational-culture-defined-courtesy-of-edgar-schein/) has a decent summary/intro.
+* [The Leader's Guide to Corporate Culture](https://hbr.org/2018/01/the-culture-factor)
 * [At Netflix, Radical Transparency and Blunt Firings Unsettle the Ranks: Buzzwords and anxiety fill the hallways as Hollywood giant tries to maintain a winning culture amid breakneck growth](https://www.wsj.com/articles/at-netflix-radical-transparency-and-blunt-firings-unsettle-the-ranks-1540497174 ) (WSJ, October 26, 2018)
 
 
