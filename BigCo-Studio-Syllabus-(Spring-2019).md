@@ -124,18 +124,18 @@ _Bradley Horowitz on campus_
 *   3:30pm kickoff (2/13)
 *   3pm presentations, party 5:00-6:30pm (2/14)
 *   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo
-*   Every team member must be prepared to give your Sprint presentation in front of the class 
+*   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
 
-**Requirements**: 4 mins 
+**Requirements:** 4 mins
 
-Team/ Intro \
-Product narrative \
-Why/why now \
-Personas \
-Vision \
-Demo (lo-fi or hi-fi) \
-Next steps
+Team/ Intro  \
+Product narrative  \
+Why/Why now/ Vision \
+Personas  \
+Validation  \
+Demo (lo-fi or hi-fi)  \
+Next steps 
 
 # **Building for millions and billions (February 21)**
 Team time: 3:20p- 4:35p
@@ -193,20 +193,22 @@ Readings
 # **Sprint 2 (March 14 & 15)**
 _Bradley Horowitz on campus_
 
-*   4pm kickoff (3/14)
-*   5-6:30pm presentations, party 6:30-7:30pm (3/15)
-*   Update the Buildboard with product narrative (140 characters max)
+*   3:30pm kickoff (2/14)
+*   3pm presentations, party 5:00-6:30pm (3/15)
+*   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
-*   Post Sprint 2 Presentation to Buildboard and sheet
+*   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
 
-**Requirements**: 4 mins 
+**Requirements:** 4 mins
 
-Strong Intro \
-Strong narrative and Vision \
-Show a Demo (no lo-fi) \
-Show validation  \
-Show your strategy \
-Next steps
+Team/ Intro  \
+Product narrative / wedge \
+Why/Why now/ Vision \
+Personas  \
+Validation \
+Demo (hi-fi) \
+Tech specs \
+Next steps 
 
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
 _Homeworks are team-based unless specified otherwise._
@@ -287,18 +289,20 @@ Your Bi-Weekly email should include:
 _Bradley Horowitz on campus_
 
 *   3:30pm kickoff (4/11)
-*   3pm presentations, happy hour 5:00-6:30pm (4/12)
+*   3pm presentations, party 5:00-6:30pm (4/12)
+*   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
-*   Finalize Buildboard update with product narrative (140 characters max)
-*   Post Sprint 3 presentation to Buildboard
+*   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
 
-**Requirements**: 4 mins 
+**Requirements:** 4 mins
 
-Strong Intro  \
-Strong narrative and vision \
-Show a Demo (no lo-fi) \
-Show validation \
-Show your strategy/tech  \
+Team/ Intro  \
+Product narrative / wedge \
+Why/Why now/ Vision \
+Personas  \
+Validation  \
+Demo (hi-fi only) \
+Tech wedge \
 Next steps
 
 # **"Spinning in" (April 18)**
