@@ -35,7 +35,7 @@ Framing the challenge & opportunity in BigCos. What advantages do BigCos have wh
 
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_
 
-- Read all BigCo Company 1-pagers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching. NOTE: During the company pitching, write down some key takeaways for each company as you will be required to submit a paper on your rankings. **_1-Pagers will be sent on Monday, 1/28 by Leandra._**
+- Read all BigCo Company 1-pagers in preparation for the pitches on Jan 31. You will be ranking all companies for team matching. NOTE: During the company pitching, write down some key takeaways for each company as you will be required to submit a paper on your rankings. **_[Read the 1-pagers here](https://drive.google.com/drive/folders/1myGV9T3xXUrlqbw0Xz-mTlb_lrIzvR98)._**
 
 
 # **Culture and organization (January 31)**
@@ -83,7 +83,7 @@ Understanding culture and how organizations work is one of the keys to getting w
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
 _Homeworks are team-based unless specified otherwise._
 
-- Rank all companies for team matching and submit a team reflection one-pager detailing why your team has chosen to rank the companies this way. This paper should give insights on the team's interests and what you want to achieve as a team. A link to submit the rankings and paper will be emailed to you. **DUE by Friday, 2/1 by 6:00p.**
+- Rank all companies for team matching and submit a team reflection one-pager detailing why your team has chosen to rank the companies this way. This paper should give insights on the team's interests and what you want to achieve as a team. A link to submit the rankings and paper will be emailed to you. **DUE by Friday, 2/1 by 6:00p. Link TBD**
 
 *Team matches are done by 2/5 noon*
 
