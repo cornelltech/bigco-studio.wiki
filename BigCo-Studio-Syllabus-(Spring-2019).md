@@ -107,7 +107,9 @@ Readings:
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
 _Homeworks are team-based unless specified otherwise._
 
-Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu. **DUE by Monday, 2/11 by 11:00p.**
+* Submit each member's GitHub handle
+
+* Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu. **DUE by Monday, 2/11 by 11:00p.**
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
