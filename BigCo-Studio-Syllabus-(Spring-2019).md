@@ -109,7 +109,9 @@ _Homeworks are team-based unless specified otherwise._
 
 * Submit each member's GitHub handle
 
-* Who is your team's General Manager (GM)? Submit a 1-pager outlining why this person is your GM. This writeup should give insights on the team's thoughts about the GM role within your team and what the team's expectations are for the person in this role. 
+* Who is your team's General Manager (GM)? Submit a 1-pager outlining why this person is your GM. This write up should give insights on the team's thoughts about the GM role within your team and what the team's expectations are for the person in this role.
+
+* Submit your team's org chart.
 
 * Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu. **DUE by Monday, 2/11 by 11:00p.**
 
