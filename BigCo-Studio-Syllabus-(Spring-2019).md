@@ -116,7 +116,7 @@ _Homeworks are team-based unless specified otherwise._
 
 * Submit your team's org chart.
 
-* Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu. **DUE by Monday, 2/11 by 11:00p.**
+* Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu.
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
@@ -126,6 +126,7 @@ Your Bi-Weekly email should include:
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 
+**DUE by Monday, 2/11 by 11:00p.**
 
 # **Sprint 1 (February 14 & 15)**
 _Bradley Horowitz on campus_
@@ -231,6 +232,7 @@ Your Bi-Weekly email should include:
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+
 **DUE by March, 3/18 by 11:00p.**
 
 # **The role of M&A and corporate VC (March 21)**
@@ -265,6 +267,7 @@ _Homeworks are team-based unless specified otherwise._
 
 - Submit your team's Tech in deck and repo link.
 - 3-5 Takeaways from your Tech in session. What are the plans to build your product in the next 2 weeks?
+
 **DUE by March, 3/21 by 1:00p.**
 
 # **Hazards ahead!  (March 28)**
@@ -291,6 +294,7 @@ Your Bi-Weekly email should include:
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+
 **DUE by March, 3/25 by 11:00p.**
 
 
