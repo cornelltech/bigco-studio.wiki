@@ -83,9 +83,9 @@ Understanding culture and how organizations work is one of the keys to getting w
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
 _Homeworks are team-based unless specified otherwise._
 
-- Rank all companies for team matching and submit a team reflection one-pager detailing why your team has chosen to rank the companies this way. This paper should give insights on the team's interests and what you want to achieve as a team. A link to submit the rankings and paper will be emailed to you. **DUE by Friday, 2/1 by 6:00p.** 
+- Rank all companies for team matching and submit a team reflection one-pager detailing why your team has chosen to rank the companies this way. This paper should give insights on the team's interests and what you want to achieve as a team. A link to submit the rankings and paper will be emailed to you. 
 
-**Submit Ranking Here: http://bit.ly/2RXp6mV**
+**Submit Ranking Here: http://bit.ly/2RXp6mV** **DUE by Friday, 2/1 by 6:00p.** 
 
 *Team matches are done by 2/5 noon*
 
