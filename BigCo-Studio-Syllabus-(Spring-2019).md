@@ -88,7 +88,7 @@ _Homeworks are team-based unless specified otherwise._
 **Submit Ranking Here: http://bit.ly/2RXp6mV** \
 **_DUE by Friday, 2/1 by 6:00p. (Absolutely No Extensions)_** 
 
-*Team matches are done by 2/5 noon*
+_***Team matches are done by 2/5 noon***_
 
 - **After your team has been matched with a company**. Write a reflection 2-page paper that summarizes your team's understanding of the company's organizational structure, culture, vision, mission, strategy, and objectives. Conclude with takeaways on how your plans to navigate within your matched company's org structure to be successful. **DUE by Thursday, 2/7 by 12:00p.**
 
