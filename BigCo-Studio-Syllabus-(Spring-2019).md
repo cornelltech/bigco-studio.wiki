@@ -114,7 +114,7 @@ _Homeworks are team-based unless specified otherwise._
 
 * Who is your team's General Manager (GM)? Submit a 1-pager outlining why this person is your GM. This write up should give insights on the team's thoughts about the GM role within your team and what the team's expectations are for the person in this role.
 
-* Submit your team's org chart.
+* Submit your team's org chart. Answer: how does your team's org fit in with your BigCo Company?
 
 * Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu.
 
