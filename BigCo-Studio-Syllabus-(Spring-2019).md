@@ -16,10 +16,14 @@ Readings listed in week-by-week schedule
 
 **Class Times:**
 
-Thursdays  \
-Team time: 3:20p- 4:35p \
-Lectures: 4:45p- 6:00p \
+Thursdays 
+Team time: 3:20p- 4:35p
+Lectures: 4:45p- 6:00p
 Crit: 6:15p- 7:25p 
+
+**Lecture slides**
+
+Slides for each lecture are posted [here](https://confluence.cornell.edu/display/~cd425/BigCo+Studio+-+Spring+2019+-+Lecture+slides) after the lecture.
 
 # **Innovator’s Dilemma (January 24)**
 _Bradley Horowitz on campus_
