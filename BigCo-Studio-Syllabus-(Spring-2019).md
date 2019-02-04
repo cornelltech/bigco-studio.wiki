@@ -154,7 +154,7 @@ Lectures: 4:45p- 6:00p
 
 Crit: 6:15p- 7:25p
 
-In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability / accessibility, and others. 
+In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability/accessibility, and others. 
 
 
 # **Incubators, accelerators, and Brickhouses (February 28)**
