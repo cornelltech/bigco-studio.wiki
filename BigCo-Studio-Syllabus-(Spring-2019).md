@@ -147,7 +147,7 @@ Validation  \
 Demo (lo-fi or hi-fi)  \
 Next steps 
 
-Room Linup: [http://bit.ly/2t5Wg56](http://bit.ly/2t5Wg56)
+Room Lineup: [http://bit.ly/2t5Wg56](http://bit.ly/2t5Wg56)
 
 # **Building for millions and billions (February 21)**
 Team time: 3:20p- 4:35p
