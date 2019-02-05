@@ -120,7 +120,7 @@ _Homeworks are team-based unless specified otherwise._
 
 * Submit your team's org chart. Answer: how does your team's org fit in with your BigCo Company?
 
-* Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu.
+* Bi-Weekly status email, include all members of your team and CC tech-studio-l@list.cornell.edu.
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
@@ -178,7 +178,7 @@ _Homeworks are team-based unless specified otherwise._
 
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
-- Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+- Bi-Weekly status email, include all members of your team and CC tech-studio-l@list.cornell.edu.
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
@@ -229,7 +229,7 @@ Next steps
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
 _Homeworks are team-based unless specified otherwise._
 
-Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+Bi-Weekly status email, include all members of your team and CC tech-studio-l@list.cornell.edu.
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
@@ -291,7 +291,7 @@ _Homeworks are team-based unless specified otherwise._
 
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
-- Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+- Bi-Weekly status email, include all members of your team and CC tech-studio-l@list.cornell.edu.
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
@@ -339,7 +339,7 @@ _Homeworks are team-based unless specified otherwise._
 
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
-- Bi-Weekly status email, include all members of your team, cc both your professors, class grader and hellostudio@cornell.edu
+- Bi-Weekly status email, include all members of your team and CC tech-studio-l@list.cornell.edu.
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
