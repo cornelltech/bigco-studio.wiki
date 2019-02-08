@@ -138,8 +138,8 @@ Your Bi-Weekly email should include:
 # **Sprint 1 (February 14 & 15)**
 _Bradley Horowitz on campus_
 
-*   3:30pm kickoff (2/13)
-*   3pm presentations, party 5:00-6:30pm (2/14)
+*   3:30pm kickoff (2/14)
+*   3pm presentations, party 5:00-6:00pm (2/15)
 *   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
