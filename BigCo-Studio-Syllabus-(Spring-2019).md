@@ -127,7 +127,7 @@ _Homeworks are team-based unless specified otherwise._
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
--  Startup Pitch: Pitch for your product
+-  Pitch: Pitch for your product, or directions of your team, or ideas you have for a product
 -  Weeks Behind: Outline what has your team accomplished
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
@@ -185,7 +185,7 @@ _Homeworks are team-based unless specified otherwise._
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
--  Startup Pitch: Pitch for your product
+-  Pitch: Pitch for your product narrative
 -  Weeks Behind: Outline what has your team accomplished
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
@@ -236,7 +236,7 @@ Bi-Weekly status email, include all members of your team and CC tech-studio-l@li
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
--  Startup Pitch: Pitch for your product
+-  Pitch: Pitch for your product narrative
 -  Weeks Behind: Outline what has your team accomplished
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
@@ -298,7 +298,7 @@ _Homeworks are team-based unless specified otherwise._
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
--  Startup Pitch: Pitch for your product
+-  Pitch: Pitch for your product narrative
 -  Weeks Behind: Outline what has your team accomplished
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
@@ -346,7 +346,7 @@ _Homeworks are team-based unless specified otherwise._
 
 Your Bi-Weekly email should include:
 -  Team Info: Name & ID Number
--  Startup Pitch: Pitch for your product
+-  Pitch: Pitch for your product narrative
 -  Weeks Behind: Outline what has your team accomplished
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
