@@ -142,7 +142,8 @@ _Bradley Horowitz on campus_
 *   3pm presentations, party 5:00-6:00pm (2/15)
 *   Update the Buildboard with product narrative (140 characters max), HMW, your bigCo company logo, add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
-*   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
+*   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard 
+*   Every team member must upload their individually signed CSP agreements [here](https://docs.google.com/forms/d/e/1FAIpQLSeP9Dsd48m7118bC5Cp7AMPwcIs16cmVY6h4xJp-b3L5C9azA/viewform).
 
 **Requirements:** 4 mins
 
