@@ -145,6 +145,8 @@ _Bradley Horowitz on campus_
 *   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard 
 *   Every team member must upload their individually signed CSP agreements [here](https://docs.google.com/forms/d/e/1FAIpQLSeP9Dsd48m7118bC5Cp7AMPwcIs16cmVY6h4xJp-b3L5C9azA/viewform).
 
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
+
 **Requirements:** 4 mins
 
 Team/ Intro  \
@@ -192,6 +194,8 @@ Your Bi-Weekly email should include:
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 **DUE by Monday, 2/25 by 11:00p.**
+
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
 # **Cultural change (March 7)**
 
@@ -241,9 +245,10 @@ Your Bi-Weekly email should include:
 -  Weeks Behind: Outline what has your team accomplished
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
--  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
-
+-  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum \
 **DUE by March, 3/18 by 11:00p.**
+
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
 # **The role of M&A and corporate VC (March 21)**
 
@@ -303,10 +308,10 @@ Your Bi-Weekly email should include:
 -  Weeks Behind: Outline what has your team accomplished
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
--  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
-
+-  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum \
 **DUE by March, 3/25 by 11:00p.**
 
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
 # **Sprint 3 (April 11 & 12)**
 _Bradley Horowitz on campus_
@@ -368,7 +373,7 @@ A BigCo fundamentally differs from a startup in how people communicate. Instead 
 _Homeworks are team-based unless specified otherwise._
 
 - Submit your team's Tech in deck and repo link.
-- 3-5 Takeaways from your Tech in session. What are the plans to build your final alpha product by 5/2?
+- 3-5 Takeaways from your Tech in session. What are the plans to build your final alpha product by 5/2? /
 **DUE by March, 3/21 by 1:00p.**
 
 # **Final graded presentations (May 2)**
