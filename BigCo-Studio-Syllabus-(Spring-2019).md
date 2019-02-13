@@ -145,6 +145,8 @@ _Bradley Horowitz on campus_
 *   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard 
 *   Every team member must upload their individually signed CSP agreements [here](https://docs.google.com/forms/d/e/1FAIpQLSeP9Dsd48m7118bC5Cp7AMPwcIs16cmVY6h4xJp-b3L5C9azA/viewform).
 
+Room Lineup: [http://bit.ly/2t5Wg56](http://bit.ly/2t5Wg56)
+
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
 **Requirements:** 4 mins
