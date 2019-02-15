@@ -147,6 +147,8 @@ _Bradley Horowitz on campus_
 
 Kickoff Deck [here](https://docs.google.com/presentation/d/1l5vSEwYn3g1bHEWARSgxEJBDJILa0ZolgvrwWXM8LBw)
 
+**MEng Students submit your technical 1-pager [here]**(https://goo.gl/forms/mq0khd5nHDlxavAb2)
+
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
 **Requirements:** 4 mins
@@ -171,6 +173,7 @@ Room assignments here: http://bit.ly/19BigCoStudioCrit
 
 In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability/accessibility, and others. 
 
+**MEng Students submit your technical 1-pager [here]**(https://goo.gl/forms/mq0khd5nHDlxavAb2)
 
 # **Incubators, accelerators, and Brickhouses (February 28)**
 _Bradley Horowitz on campus_
