@@ -188,7 +188,10 @@ Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB)
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
 _Homeworks are team-based unless specified otherwise._
 
+- Complete the Sprint 1 Buildboard deliverables listed above (check your inbox/spam for an invite to access your team's repo)
+
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
+
 
 - Bi-Weekly status email, include all members of your team, both your professor and CC tech-studio-l@list.cornell.edu.
 
