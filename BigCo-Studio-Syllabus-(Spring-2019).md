@@ -352,22 +352,6 @@ Lectures: 4:45p- 6:00p
 
 Crit: 6:15p- 7:25p
 
-How do you "spin in" your new product in a BigCo and make it durable and long-lasting? What happens when a disruptive product you've built internally needs to scale and you have to switch from being a "pirate" to a "captain"?
-
-**HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
-_Homeworks are team-based unless specified otherwise._
-
-- Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
-
-- Bi-Weekly status email, include all members of your team, both your professor and CC tech-studio-l@list.cornell.edu.
-
-Your Bi-Weekly email should include:
--  Team Info: Name & ID Number
--  Pitch: Pitch for your product narrative
--  Weeks Behind: Outline what has your team accomplished
--  Key Takeaways: What are some key takeaways your team has learned in the past weeks
--  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
--  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 
 # **The Art of Communication (April 25)**
 _Bradley Horowitz on campus_
@@ -377,6 +361,7 @@ Tech in Group 1: 3:20p- 4:35p
 Lectures: 4:45p- 6:00p
 
 Tech in Group 2: 6:00p- 7:15p
+
 
 A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to communicate requirements, track work, articulate goals, show progress, communicate within the team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of the students' specific experiences in their projects that may be relevant to the topic.
 
