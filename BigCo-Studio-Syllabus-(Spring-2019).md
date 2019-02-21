@@ -188,7 +188,7 @@ Hack Days, 20% time, Xerox Parc, Google X, Area 121, Brickhouse, Building 8 (FB)
 **HOMEWORK:** _Submit all homework here: http://bit.ly/BC19HW_ \
 _Homeworks are team-based unless specified otherwise._
 
-- Complete the Sprint 1 Buildboard deliverables listed above (check your inbox/spam for an invite to access your team's repo). **Check your repo [here]**(http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
+- Complete the Sprint 1 Buildboard deliverables listed above (check your inbox/spam for an invite to access your team's repo). **Check your repo [here](http://buildboard-10044.cornelltech.io/bigco-studio-2019/)**
 
 - Crit: 5-6 sentences summarizing feedback received **&** 5-6 sentences on how your team will use the feedback to continue building
 
@@ -231,7 +231,7 @@ _Bradley Horowitz on campus_
 *   Update the Buildboard with product narrative (140 characters max), HMW, your bigCo company logo, add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 2 Presentation, update HMW and Product Narrative to Buildboard
-*   Check your repo [here]**(http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
+*   Check your repo [here](http://buildboard-10044.cornelltech.io/bigco-studio-2019/)**
 
 **Requirements:** 4 mins
 
@@ -331,7 +331,7 @@ _Bradley Horowitz on campus_
 *   Update the Buildboard with product narrative (140 characters max), HMW, your bigCo company logo, add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 3 Presentation, update HMW and Product Narrative to Buildboard
-*   Check your repo [here]**(http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
+*   Check your repo [here](http://buildboard-10044.cornelltech.io/bigco-studio-2019/)**
 
 **Requirements:** 4 mins
 
@@ -400,7 +400,7 @@ DUE BEFORE YOUR PRESENTATION
 *   Final Deck
 *   Final Buildboard updates with all sprint presentations, HMW updated, product narrative updated, link to repos, and all grammar checked
 *   Team poster
-*   Check your repo [here]**(http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
+*   Check your repo [here](http://buildboard-10044.cornelltech.io/bigco-studio-2019/)**
 
 #### 
 **May 17: Open Studio**
