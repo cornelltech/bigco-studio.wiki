@@ -202,7 +202,7 @@ Your Bi-Weekly email should include:
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
-**DUE by Monday, 2/25 by 11:00p.**
+**DUE by Monday, 3/4 by 11:00p.**
 
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
