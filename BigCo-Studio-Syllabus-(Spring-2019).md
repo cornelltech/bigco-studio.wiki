@@ -212,12 +212,11 @@ Team time: 3:20p- 4:35p
 
 Lectures: 4:45p- 6:00p
 
-
 What to do when things aren’t working. How to effectively challenge/change culture. Is your BigCo up to the innovation task? How do you know when it is time to pursue another project, work somewhere else, or just plain quit?
 
 Readings
 
-* Peter Drucker, "Don’t Change Corporate Culture, Use it!" (WSJ, March 28, 1991)
+* Peter Drucker, ["Don’t Change Corporate Culture, Use it!"](https://confluence.cornell.edu/download/attachments/365667962/Drucker%20-%20Culture%20-%20WSJ%20-%201991.pdf?api=v2) (WSJ, March 28, 1991)
 
 * "[A Wise Man Leaves Facebook,](https://www.nytimes.com/2018/09/27/opinion/facebook-instagram-systrom.html)" Kara Swisher (about Kevin Systrom of Instagram leaving Facebook)
 
