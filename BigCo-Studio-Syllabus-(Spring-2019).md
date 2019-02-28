@@ -293,7 +293,7 @@ _Homeworks are team-based unless specified otherwise._
 - Submit your team's Tech in deck and repo link.
 - 3-5 Takeaways from your Tech in session. What are the plans to build your product in the next 2 weeks?
 
-**DUE by March, 3/21 by 1:00p.**
+**DUE by March, 3/21 by 11:00p.**
 
 # **Hazards ahead!  (March 28)**
 
@@ -319,7 +319,8 @@ Your Bi-Weekly email should include:
 -  Key Takeaways: What are some key takeaways your team has learned in the past weeks
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum \
-**DUE by March, 3/25 by 11:00p.**
+
+**DUE by March, 4/1 by 11:00p.**
 
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
@@ -369,6 +370,7 @@ Your Bi-Weekly email should include:
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 
+**DUE by March, 3/22 by 11:00p.**
 
 # **"Spinning In" (April 25)**
 _Bradley Horowitz on campus_
@@ -386,7 +388,7 @@ _Homeworks are team-based unless specified otherwise._
 
 - Submit your team's Tech in deck and repo link.
 - 3-5 Takeaways from your Tech in session. What are the plans to build your final alpha product by 5/2? /
-**DUE by March, 3/21 by 1:00p.**
+**DUE by March, 4/21 by 11:00p.**
 
 # **Final graded presentations (May 2)**
 _Bradley Horowitz on campus_
