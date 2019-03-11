@@ -261,11 +261,10 @@ Your Bi-Weekly email should include:
 
 # **The role of M&A and corporate VC (March 21)**
 
-Tech in Group 1: 3:20p- 4:35p
+Tech in (all teams): 3:20p- 4:35p
 
 Lectures: 4:45p- 6:00p
 
-Tech in Group 2: 6:00p- 7:15p
 
 
 Should you consider buying instead of building? In this lecture, we’ll explore:
@@ -374,11 +373,10 @@ Your Bi-Weekly email should include:
 # **"Spinning In" (April 25)**
 _Bradley Horowitz on campus_
 
-Tech in Group 1: 3:20p- 4:35p
+Tech in (all teams): 3:20p- 4:35p
 
 Lectures: 4:45p- 6:00p
 
-Tech in Group 2: 6:00p- 7:15p
 
 How do you "spin in" your new product in a BigCo and make it durable and long-lasting? What happens when a disruptive product you've built internally needs to scale and you have to switch from being a "pirate" to a "captain"?
 
