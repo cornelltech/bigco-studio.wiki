@@ -322,6 +322,10 @@ Your Bi-Weekly email should include:
 
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
+# **Spring Break (April 3)**
+
+No class this week.
+
 # **Sprint 3 (April 11 & 12)**
 _Bradley Horowitz on campus_
 
