@@ -322,7 +322,7 @@ Your Bi-Weekly email should include:
 
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
-# **Spring Break (April 3)**
+# **Spring Break (April 4)**
 
 No class this week.
 
