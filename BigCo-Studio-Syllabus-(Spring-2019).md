@@ -295,6 +295,8 @@ _Homeworks are team-based unless specified otherwise._
 
 **DUE by March, 3/21 by 11:00p.**
 
+- Complete the mid-semester peer feedback survey (Khoa will send the link). The mid-semester and final-semester peer feedbacks are worth 15% of your personal grade. Be thoughtful and insightful about your feedback. DUE by 3/29 @11:59p.
+
 # **Hazards ahead!  (March 28)**
 
 Team time: 3:20p- 4:35p
@@ -392,6 +394,8 @@ _Homeworks are team-based unless specified otherwise._
 - Submit your team's Tech in deck and repo link.
 - 3-5 Takeaways from your Tech in session. What are the plans to build your final alpha product by 5/2? /
 **DUE by March, 4/25 by 11:00p.**
+
+Complete the mid-semester peer feedback survey (Khoa will send the link). The mid-semester and final-semester peer feedbacks are worth 15% of your personal grade. Be thoughtful and insightful about your feedback. DUE by 5/07 @11:59p.
 
 # **Final graded presentations (May 2)**
 _Bradley Horowitz on campus_
