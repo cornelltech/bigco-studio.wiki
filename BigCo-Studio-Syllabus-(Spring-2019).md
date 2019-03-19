@@ -169,7 +169,8 @@ Team time: 3:20p- 4:35p
 Lectures: 4:45p- 6:00p
 
 Crit: 6:15p- 7:25p
-Room assignments here: http://bit.ly/19BigCoStudioCrit
+
+
 
 In a startup, you hack something together and you ship it then see what happens. Reaching millions and billions at scale introduces new opportunities and challenges. We will take a look at internationalization/localization, regulatory issues, legal considerations, usability/accessibility, and others. 
 
@@ -304,6 +305,7 @@ Team time: 3:20p- 4:35p
 Lectures: 4:45p- 6:00p
 
 Crit: 6:15p- 7:25p
+Room assignments here: http://bit.ly/19BigCoStudioCrit
 
 BigCo life is full of activity that can be a distraction to building products. Some of these include re-orgs, budgeting, M&A that threatens to replace your product line and possibly team, competitive pressures, and even investor pressure. We will talk through these and how to think about them while staying focused on your work.
 
