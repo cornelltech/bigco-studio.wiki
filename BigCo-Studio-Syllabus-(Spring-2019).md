@@ -169,6 +169,7 @@ Team time: 3:20p- 4:35p
 Lectures: 4:45p- 6:00p
 
 Crit: 6:15p- 7:25p
+Room assignments here: http://bit.ly/19BigCoStudioCrit
 
 
 
@@ -360,6 +361,7 @@ Team time: 3:20p- 4:35p
 Lectures: 4:45p- 6:00p
 
 Crit: 6:15p- 7:25p
+Room assignments here: http://bit.ly/19BigCoStudioCrit
 
 A BigCo fundamentally differs from a startup in how people communicate. Instead of talking across the room, you may be communicating across time zones, business unit lines, and different internal company cultures. We'll discuss building working communication mechanisms inside BigCos: how to communicate requirements, track work, articulate goals, show progress, communicate within the team, and up and down the chain in a complex environment. We are intentionally leaving this for last so we can discuss some of the students' specific experiences in their projects that may be relevant to the topic.
 
