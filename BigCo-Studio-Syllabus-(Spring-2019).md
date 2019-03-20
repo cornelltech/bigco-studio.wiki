@@ -300,6 +300,7 @@ _Homeworks are team-based unless specified otherwise._
 - Complete the mid-semester peer feedback survey (Khoa will send the link). The mid-semester and final-semester peer feedbacks are worth 15% of your personal grade. Be thoughtful and insightful about your feedback. DUE by 3/29 @11:59p.
 
 # **Hazards ahead!  (March 28)**
+_Bradley Horowitz on campus_
 
 Team time: 3:20p- 4:35p
 
