@@ -410,7 +410,7 @@ _Bradley Horowitz on campus_
 Present your final product! You will present to your peers (all members of the team _must_ be present) on this date and teams will be required to set up an appointment to present to your BigCo advisor.
 
 **Group 1: 3:20p- 4:20p** \
-15 mins break/buffer time
+15 mins break/buffer time \
 **Group 2: 4:35p- 5:35p** \
 
 DUE BEFORE YOUR PRESENTATION
