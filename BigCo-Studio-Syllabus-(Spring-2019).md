@@ -411,7 +411,7 @@ Present your final product! You will present to your peers (all members of the t
 
 **Group 1: 3:20p- 4:20p** \
 15 mins break/buffer time \
-**Group 2: 4:35p- 5:35p** \
+**Group 2: 4:35p- 5:35p** 
 
 **DUE BEFORE YOUR PRESENTATION**
 
