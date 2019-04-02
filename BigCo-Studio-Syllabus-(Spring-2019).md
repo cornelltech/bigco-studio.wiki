@@ -413,7 +413,7 @@ Present your final product! You will present to your peers (all members of the t
 15 mins break/buffer time \
 **Group 2: 4:35p- 5:35p** \
 
-DUE BEFORE YOUR PRESENTATION
+**DUE BEFORE YOUR PRESENTATION**
 
 *   Final Product
 *   Final Deck
