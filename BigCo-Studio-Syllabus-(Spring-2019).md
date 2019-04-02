@@ -409,18 +409,20 @@ _Bradley Horowitz on campus_
 
 Present your final product! You will present to your peers (all members of the team _must_ be present) on this date and teams will be required to set up an appointment to present to your BigCo advisor.
 
-**TIME: TBD**
+**Group 1: 3:20p- 4:20p** \
+15 mins break/buffer time
+**Group 2: 4:35p- 5:35p** \
 
 DUE BEFORE YOUR PRESENTATION
 
 *   Final Product
 *   Final Deck
-*   Final Buildboard updates with all sprint presentations, HMW updated, product narrative updated, link to repos, and all grammar checked
-*   Team poster
-*   Check your repo [here](http://buildboard-10044.cornelltech.io/bigco-studio-2019/)**
+*   Final Buildboard updates with all sprint presentations, product narrative updated (140 characters max), updated HMW, link to repos, and all grammar checked
+*   Startup Studio team poster
+*   Check your repo [here]http://buildboard-10044.cornelltech.io/startup-studio-2019/)
 
 #### 
-**May 17: Open Studio**
+**May 17: Open Studio & Startup Awards**
 
 *   3:30pm-7:00pm
 
