@@ -415,7 +415,7 @@ Present your final product! You will present to your peers (all members of the t
 
 **DUE BEFORE YOUR PRESENTATION**
 
-*   Final Product
+*   Final Alpha Product
 *   Final Deck
 *   Final Buildboard updates with all sprint presentations, product narrative updated (140 characters max), updated HMW, link to repos, and all grammar checked
 *   Startup Studio team poster
