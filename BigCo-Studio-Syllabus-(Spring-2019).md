@@ -356,6 +356,8 @@ Demo (hi-fi only) \
 Tech wedge \
 Next steps
 
+Deck [here](https://docs.google.com/presentation/d/1G1yDFdwKl59JUO_T7_HSpnqSXRyish6bIqjWKNFhJzs/edit?usp=sharing)
+
 # **The Art of Communication (April 18)**
 
 Team time: 3:20p- 4:35p
