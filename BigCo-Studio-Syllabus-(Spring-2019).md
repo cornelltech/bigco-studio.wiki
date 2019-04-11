@@ -424,7 +424,7 @@ Present your final product! You will present to your peers (all members of the t
 #### 
 **May 17: Open Studio & Startup Awards**
 
-*   3:30pm-7:00pm
+*   3:00pm-7:00pm
 
 ### 
 **[Grading](https://github.com/cornelltech/bigco-studio/wiki/Grading)**
