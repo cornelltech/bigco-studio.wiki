@@ -385,6 +385,8 @@ Your Bi-Weekly email should include:
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 
+[Reminder - teams must schedule a final presentation with their companies between May 2nd - May 7th. Work on scheduling ASAP]
+
 **DUE by March, 4/22 by 11:00p.**
 
 # **"Spinning In" (April 25)**
@@ -420,8 +422,10 @@ Present your final product! You will present to your peers (all members of the t
 *   Final Alpha Product
 *   Final Deck
 *   Final Buildboard updates with all sprint presentations, product narrative updated (140 characters max), updated HMW, link to repos, and all grammar checked
-*   Startup Studio team poster
+*   BigCo Studio team poster
 *   Check your repo [here]http://buildboard-10044.cornelltech.io/startup-studio-2019/)
+*   Schedule a presentation with your Company Advisor between May 2nd-May 7th. Copy Leandra (leandra.elberger@cornell.edu) on the calendar invite to get credit. 
+
 
 #### 
 **May 17: Open Studio & Startup Awards**
