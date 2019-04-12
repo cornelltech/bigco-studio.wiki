@@ -385,7 +385,7 @@ Your Bi-Weekly email should include:
 -  Weeks Ahead: What does your team want to accomplish in the next 2 weeks
 -  Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 
-[Reminder - teams must schedule a final presentation with their companies between May 2nd - May 7th. Work on scheduling ASAP]
+[Reminder - teams must schedule a final presentation with their companies between May 2nd - May 7th. Work on scheduling ASAP. Copy Leandra (leandra.elberger@cornell.edu) on the calendar invite to get credit.]
 
 **DUE by March, 4/22 by 11:00p.**
 
