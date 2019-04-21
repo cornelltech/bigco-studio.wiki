@@ -392,7 +392,7 @@ Your Bi-Weekly email should include:
 # **"Spinning In" (April 25)**
 _Bradley Horowitz on campus_
 
-Tech in (all teams): 3:20p- 4:35p
+Tech in (all teams): 3:20p- 4:35p: Linup and requirements [https://docs.google.com/presentation/d/1TLShl_XSQAGRJBkFVsY4RsF_g9rvgS8q0RXRcTkuItk/edit?usp=sharing](here)
 
 Lectures: 4:45p- 6:00p
 
