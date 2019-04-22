@@ -422,7 +422,7 @@ Present your final product! You will present to your peers (all members of the t
 *   Final Alpha Product
 *   Final Deck
 *   Final Buildboard updates with all sprint presentations, product narrative updated (140 characters max), updated HMW, link to repos, and all grammar checked
-*   BigCo Studio team poster [Directions posted here](http://bit.ly/2GzQD6y)
+*   BigCo Studio team poster [Directions posted here](http://bit.ly/2Uwg7Wv)
 *   Check your repo [here]http://buildboard-10044.cornelltech.io/startup-studio-2019/)
 *   Schedule a presentation with your Company Advisor between May 2nd-May 7th. Copy Leandra (leandra.elberger@cornell.edu) on the calendar invite to get credit. 
 
