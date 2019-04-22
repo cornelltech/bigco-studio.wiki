@@ -426,6 +426,7 @@ Present your final product! You will present to your peers (all members of the t
 *   Check your repo [here]http://buildboard-10044.cornelltech.io/startup-studio-2019/)
 *   Schedule a presentation with your Company Advisor between May 2nd-May 7th. Copy Leandra (leandra.elberger@cornell.edu) on the calendar invite to get credit. 
 
+**Submit final deliverables here:** [http://bit.ly/BC19HW](http://bit.ly/BC19HW)
 
 #### 
 **May 17: Open Studio & Startup Awards**
