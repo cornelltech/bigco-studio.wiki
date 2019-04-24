@@ -420,6 +420,8 @@ Present your final product! You will present to your peers (all members of the t
 15 mins break/buffer time \
 **Group 2: 4:35p- 5:35p** 
 
+[**See Lineup Here**](https://docs.google.com/presentation/d/1A0HLbkcNvQgoajSawEy9SitkBWET2xyLXbHhoVdQI7c/edit?usp=sharing)
+
 **DUE BEFORE YOUR PRESENTATION**
 
 *   Final Alpha Product
