@@ -404,7 +404,7 @@ _Homeworks are team-based unless specified otherwise._
 
 - Submit your team's Tech in deck and repo link.
 - 3-5 Takeaways from your Tech in session. What are the plans to build your final alpha product by 5/2? /
-**DUE by March, 4/25 by 11:00p.**
+**DUE by 4/25 by 11:00p.**
 
 Complete the mid-semester peer feedback survey (Khoa will send the link). The mid-semester and final-semester peer feedbacks are worth 15% of your personal grade. Be thoughtful and insightful about your feedback. DUE by 5/06 @11:59p.
 
