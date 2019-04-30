@@ -433,6 +433,10 @@ Present your final product! You will present to your peers (all members of the t
 
 **Submit final deliverables here:** [http://bit.ly/BC19HW](http://bit.ly/BC19HW)
 
+Complete the mid-semester peer feedback survey (Khoa will send the link). The mid-semester and final-semester peer feedbacks are worth 15% of your personal grade. Be thoughtful and insightful about your feedback. DUE by 5/06 @11:59p.
+
+**SUBMIT HERE:** [http://bit.ly/2UChtPp](http://bit.ly/2UChtPp)
+
 #### 
 **May 17: Open Studio & Startup Awards**
 
